@@ -1,0 +1,2591 @@
+{
+ "_note": "Quiz bank. The 'key' is the correct option and must never be sent to the browser before the student answers. Server-only.",
+ "option_ids": [
+  "a",
+  "b",
+  "c",
+  "d"
+ ],
+ "min_questions": 3,
+ "topic_missions": {
+  "science.circuit_workshop": [
+   "circuits_series_parallel",
+   "circuits_ohms_law",
+   "circuits_dimmer",
+   "circuits_short"
+  ],
+  "science.pendulum": [
+   "lab_pendulum"
+  ],
+  "science.particles": [
+   "lab_states"
+  ],
+  "science.plant_cell": [
+   "lab_cell"
+  ],
+  "history.india.mohenjo_daro": [
+   "indus_plan",
+   "indus_water",
+   "indus_evidence"
+  ],
+  "history.india.dholavira": [
+   "dholavira_water"
+  ],
+  "history.india.sanchi": [
+   "sanchi_phases"
+  ],
+  "history.egypt.giza": [
+   "egypt_giza"
+  ],
+  "history.egypt.great_pyramid": [
+   "egypt_interior",
+   "egypt_materials"
+  ],
+  "history.egypt.karnak": [
+   "egypt_karnak"
+  ],
+  "history.egypt.aswan": [
+   "egypt_aswan"
+  ],
+  "history.egypt.nile": [
+   "egypt_nile"
+  ],
+  "history.egypt.evidence": [
+   "egypt_evidence"
+  ],
+  "geography.ganga": [
+   "geo_field_ganga",
+   "geo_ganga"
+  ],
+  "geography.monsoon": [
+   "geo_field_monsoon",
+   "geo_monsoon"
+  ],
+  "geography.landforms": [
+   "geo_field_landforms",
+   "geo_compare"
+  ],
+  "geography.terrain": [
+   "geo_profile"
+  ],
+  "geography.continents": [
+   "geo_world"
+  ]
+ },
+ "quizzes": {
+  "science.electricity": [
+   {
+    "id": "science.electricity.one-path",
+    "topic_id": "science.electricity",
+    "lesson_id": "science-circuit-workshop",
+    "text": "The bulb and the switch in your lab form one single loop with the battery. What do you know about the current in that loop?",
+    "options": {
+     "a": "It is the same through each part",
+     "b": "It is larger in the bulb than in the switch",
+     "c": "It is used up before it reaches the switch",
+     "d": "It flows only in the battery"
+    },
+    "key": "a",
+    "explanation": "In series the components share one path, so the same current flows through each of them.",
+    "hint": "How many different paths can the current take in one loop?",
+    "fact_ids": [
+     "series"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.electricity.voltage",
+    "topic_id": "science.electricity",
+    "lesson_id": "science-circuit-workshop",
+    "text": "The resistance of a resistor stays the same and you double the voltage across it. What happens to the current?",
+    "options": {
+     "a": "It halves",
+     "b": "It doubles",
+     "c": "It stays the same",
+     "d": "It stops flowing"
+    },
+    "key": "b",
+    "explanation": "Current is directly proportional to the voltage at constant temperature (V = I x R), so doubling one doubles the other.",
+    "hint": "Use V = I x R and keep R fixed.",
+    "fact_ids": [
+     "ohm"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.electricity.shared",
+    "topic_id": "science.electricity",
+    "lesson_id": "science-circuit-workshop",
+    "text": "Two bulbs are connected one after the other to one battery. What happens to the battery's voltage?",
+    "options": {
+     "a": "Each bulb gets all of it",
+     "b": "Only the first bulb gets any",
+     "c": "The bulbs share it",
+     "d": "It disappears in the wires"
+    },
+    "key": "c",
+    "explanation": "In series the components share one path, and the battery's voltage is shared between them.",
+    "hint": "Both bulbs sit on the same single path.",
+    "fact_ids": [
+     "series"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.electricity.branches",
+    "topic_id": "science.electricity",
+    "lesson_id": "science-circuit-workshop",
+    "text": "Two bulbs are on separate branches, and each branch is connected across the battery. How much voltage does each branch get?",
+    "options": {
+     "a": "Half of the voltage",
+     "b": "None, unless the other is off",
+     "c": "A share that depends on its position",
+     "d": "The full voltage"
+    },
+    "key": "d",
+    "explanation": "In parallel each branch is connected across the battery, so each gets the full voltage.",
+    "hint": "Each branch touches both ends of the battery.",
+    "fact_ids": [
+     "parallel"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.electricity.protect",
+    "topic_id": "science.electricity",
+    "lesson_id": "science-circuit-workshop",
+    "text": "Which part protects a circuit by breaking it when the current is too large?",
+    "options": {
+     "a": "A fuse",
+     "b": "A voltmeter",
+     "c": "A battery",
+     "d": "An ammeter"
+    },
+    "key": "a",
+    "explanation": "A fuse melts and breaks the circuit when the current is too large.",
+    "hint": "It works by melting.",
+    "fact_ids": [
+     "fuse"
+    ],
+    "object_id": null
+   }
+  ],
+  "science.circuit_workshop": [
+   {
+    "id": "science.circuit_workshop.ohm",
+    "topic_id": "science.circuit_workshop",
+    "lesson_id": "science-circuit-workshop",
+    "text": "What does Ohm's law say about a resistor at constant temperature?",
+    "options": {
+     "a": "Current is proportional to voltage",
+     "b": "Current is proportional to time",
+     "c": "Voltage never changes the current",
+     "d": "Resistance grows with the current"
+    },
+    "key": "a",
+    "explanation": "For a resistor at constant temperature the current is directly proportional to the voltage across it: V = I x R.",
+    "hint": "Think of V = I x R.",
+    "fact_ids": [
+     "ohm"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.circuit_workshop.ohm-resist",
+    "topic_id": "science.circuit_workshop",
+    "lesson_id": "science-circuit-workshop",
+    "text": "You keep the same voltage but choose a resistor with twice the resistance. What happens to the current?",
+    "options": {
+     "a": "It doubles",
+     "b": "It halves",
+     "c": "It stays the same",
+     "d": "It becomes four times as large"
+    },
+    "key": "b",
+    "explanation": "From V = I x R: with the same voltage, twice the resistance means half the current.",
+    "hint": "The product I x R has to stay the same.",
+    "fact_ids": [
+     "ohm"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.circuit_workshop.series",
+    "topic_id": "science.circuit_workshop",
+    "lesson_id": "science-circuit-workshop",
+    "text": "Two bulbs are in series. Is the current used up by the first one?",
+    "options": {
+     "a": "Yes, the second bulb gets none",
+     "b": "Yes, the second bulb gets half of it",
+     "c": "No, the same current flows through both",
+     "d": "No, the second bulb gets more of it"
+    },
+    "key": "c",
+    "explanation": "Components in series share one path, so the same current flows through each and the battery's voltage is shared.",
+    "hint": "There is only one path in series.",
+    "fact_ids": [
+     "series"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.circuit_workshop.parallel",
+    "topic_id": "science.circuit_workshop",
+    "lesson_id": "science-circuit-workshop",
+    "text": "Why does each branch of a parallel circuit get the full voltage?",
+    "options": {
+     "a": "Each has its own battery",
+     "b": "The branches share one path",
+     "c": "The current is the same everywhere",
+     "d": "Each is connected across the battery"
+    },
+    "key": "d",
+    "explanation": "In parallel each branch is connected directly across the battery and gets the full voltage.",
+    "hint": "Where do the two ends of a branch go?",
+    "fact_ids": [
+     "parallel"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.circuit_workshop.ammeter",
+    "topic_id": "science.circuit_workshop",
+    "lesson_id": "science-circuit-workshop",
+    "text": "How do you connect an ammeter to measure the current through a bulb?",
+    "options": {
+     "a": "In series with the bulb",
+     "b": "In parallel with the bulb",
+     "c": "Across the battery",
+     "d": "Anywhere outside the loop"
+    },
+    "key": "a",
+    "explanation": "An ammeter is connected in series.",
+    "hint": "The same current has to pass through the meter too.",
+    "fact_ids": [
+     "ammeter"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.circuit_workshop.voltmeter",
+    "topic_id": "science.circuit_workshop",
+    "lesson_id": "science-circuit-workshop",
+    "text": "How do you connect a voltmeter to measure the voltage across a bulb?",
+    "options": {
+     "a": "In series with the bulb",
+     "b": "In parallel across the bulb",
+     "c": "In place of the bulb",
+     "d": "Between the fuse and the switch"
+    },
+    "key": "b",
+    "explanation": "A voltmeter is connected in parallel across the component.",
+    "hint": "It compares the two ends of the component.",
+    "fact_ids": [
+     "ammeter"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.circuit_workshop.fuse",
+    "topic_id": "science.circuit_workshop",
+    "lesson_id": "science-circuit-workshop",
+    "text": "What does a fuse do when the current is too large?",
+    "options": {
+     "a": "It makes the battery stronger",
+     "b": "It stores the extra current",
+     "c": "It melts and breaks the circuit",
+     "d": "It turns the current around"
+    },
+    "key": "c",
+    "explanation": "A fuse melts and breaks the circuit when the current is too large, which protects the circuit.",
+    "hint": "Protecting means stopping the current.",
+    "fact_ids": [
+     "fuse"
+    ],
+    "object_id": null
+   }
+  ],
+  "science.pendulum": [
+   {
+    "id": "science.pendulum.depends",
+    "topic_id": "science.pendulum",
+    "lesson_id": "science-lab-stations",
+    "text": "For small swings, what does the period of a simple pendulum depend on?",
+    "options": {
+     "a": "Its length and gravity",
+     "b": "Its mass and colour",
+     "c": "Its mass and length",
+     "d": "Only the mass of its bob"
+    },
+    "key": "a",
+    "explanation": "For small swings the period depends on the length and on gravity: T = 2 x pi x sqrt(L / g).",
+    "hint": "Look at the letters under the square root.",
+    "fact_ids": [
+     "period"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.pendulum.mass",
+    "topic_id": "science.pendulum",
+    "lesson_id": "science-lab-stations",
+    "text": "You make the bob heavier and change nothing else. What happens to the period?",
+    "options": {
+     "a": "It gets longer",
+     "b": "It stays the same",
+     "c": "It gets shorter",
+     "d": "The pendulum stops"
+    },
+    "key": "b",
+    "explanation": "The period does not depend on the mass of the bob.",
+    "hint": "Compare two readings where only the mass changed.",
+    "fact_ids": [
+     "period"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.pendulum.longer",
+    "topic_id": "science.pendulum",
+    "lesson_id": "science-lab-stations",
+    "text": "You make the string longer. What happens to the time for one swing?",
+    "options": {
+     "a": "It gets shorter",
+     "b": "It stays the same",
+     "c": "It gets longer",
+     "d": "It depends on the bob's mass"
+    },
+    "key": "c",
+    "explanation": "In T = 2 x pi x sqrt(L / g) a larger length L gives a longer period.",
+    "hint": "Follow L through the formula.",
+    "fact_ids": [
+     "period"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.pendulum.four",
+    "topic_id": "science.pendulum",
+    "lesson_id": "science-lab-stations",
+    "text": "You make the pendulum four times as long. By how much does the period change?",
+    "options": {
+     "a": "It becomes four times as long",
+     "b": "It halves",
+     "c": "It does not change",
+     "d": "It doubles"
+    },
+    "key": "d",
+    "explanation": "The period goes with the square root of the length: the square root of four is two, so the period doubles.",
+    "hint": "Length is inside a square root.",
+    "fact_ids": [
+     "period"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "science.pendulum.air",
+    "topic_id": "science.pendulum",
+    "lesson_id": "science-lab-stations",
+    "text": "Why does the pendulum in this station never slow to a stop?",
+    "options": {
+     "a": "The model has no air resistance",
+     "b": "The bob has a motor",
+     "c": "The string is made of metal",
+     "d": "The bob is very heavy"
+    },
+    "key": "a",
+    "explanation": "The station solves the pendulum equation with no air resistance, so the swing does not die away.",
+    "hint": "Something that slows real swings is left out of the model.",
+    "fact_ids": [
+     "pend_model"
+    ],
+    "object_id": null
+   }
+  ],
+  "science.particles": [
+   {
+    "id": "science.particles.solid",
+    "topic_id": "science.particles",
+    "lesson_id": "science-lab-stations",
+    "text": "How do particles move in a solid?",
+    "options": {
+     "a": "They vibrate about fixed places",
+     "b": "They slide past each other",
+     "c": "They move freely everywhere",
+     "d": "They do not move at all"
+    },
+    "key": "a",
+    "explanation": "In solids particles vibrate about fixed places.",
+    "hint": "Watch one particle in the ice: does it leave its place?",
+    "fact_ids": [
+     "particles"
+    ],
+    "object_id": "chemistry"
+   },
+   {
+    "id": "science.particles.liquid",
+    "topic_id": "science.particles",
+    "lesson_id": "science-lab-stations",
+    "text": "How do particles move in a liquid?",
+    "options": {
+     "a": "They stay fixed and vibrate",
+     "b": "They slide past each other",
+     "c": "They stop completely",
+     "d": "They fly freely and fill the chamber"
+    },
+    "key": "b",
+    "explanation": "In liquids particles slide past each other.",
+    "hint": "A liquid can flow.",
+    "fact_ids": [
+     "particles"
+    ],
+    "object_id": "chemistry"
+   },
+   {
+    "id": "science.particles.gas",
+    "topic_id": "science.particles",
+    "lesson_id": "science-lab-stations",
+    "text": "Which of these fills its whole container?",
+    "options": {
+     "a": "A solid",
+     "b": "A liquid",
+     "c": "A gas",
+     "d": "Both a solid and a liquid"
+    },
+    "key": "c",
+    "explanation": "In gases the particles move freely and fill the container.",
+    "hint": "Which particles are free to go anywhere?",
+    "fact_ids": [
+     "particles"
+    ],
+    "object_id": "chemistry"
+   },
+   {
+    "id": "science.particles.heat",
+    "topic_id": "science.particles",
+    "lesson_id": "science-lab-stations",
+    "text": "What does heating do to the particles?",
+    "options": {
+     "a": "It makes them grow larger",
+     "b": "It makes them move more slowly",
+     "c": "It changes their colour",
+     "d": "It makes them move faster"
+    },
+    "key": "d",
+    "explanation": "Heating makes particles move faster.",
+    "hint": "Watch their movement while the temperature rises.",
+    "fact_ids": [
+     "particles"
+    ],
+    "object_id": "chemistry"
+   },
+   {
+    "id": "science.particles.melt",
+    "topic_id": "science.particles",
+    "lesson_id": "science-lab-stations",
+    "text": "At normal atmospheric pressure, at what temperature does ice melt?",
+    "options": {
+     "a": "0 C",
+     "b": "10 C",
+     "c": "50 C",
+     "d": "100 C"
+    },
+    "key": "a",
+    "explanation": "At normal atmospheric pressure ice melts at 0 C.",
+    "hint": "It is the zero of the Celsius scale.",
+    "fact_ids": [
+     "water_points"
+    ],
+    "object_id": "chemistry"
+   },
+   {
+    "id": "science.particles.boil",
+    "topic_id": "science.particles",
+    "lesson_id": "science-lab-stations",
+    "text": "At normal atmospheric pressure, at what temperature does water boil?",
+    "options": {
+     "a": "0 C",
+     "b": "100 C",
+     "c": "37 C",
+     "d": "200 C"
+    },
+    "key": "b",
+    "explanation": "At normal atmospheric pressure water boils at 100 C.",
+    "hint": "It is far above the melting point of ice.",
+    "fact_ids": [
+     "water_points"
+    ],
+    "object_id": "chemistry"
+   },
+   {
+    "id": "science.particles.model",
+    "topic_id": "science.particles",
+    "lesson_id": "science-lab-stations",
+    "text": "Which statement about the particle chamber is true?",
+    "options": {
+     "a": "It shows every particle in the water",
+     "b": "It shows the true size of particles",
+     "c": "It is a simplified model, not to scale",
+     "d": "It is a film of real particles"
+    },
+    "key": "c",
+    "explanation": "The chamber is a simplified model: particles are not to scale and only a few are shown.",
+    "hint": "Could you see real water particles this way?",
+    "fact_ids": [
+     "part_model"
+    ],
+    "object_id": "chemistry"
+   }
+  ],
+  "science.plant_cell": [
+   {
+    "id": "science.plant_cell.nucleus",
+    "topic_id": "science.plant_cell",
+    "lesson_id": "science-lab-stations",
+    "text": "Which part controls the activities of the cell?",
+    "options": {
+     "a": "Nucleus",
+     "b": "Cell wall",
+     "c": "Vacuole",
+     "d": "Chloroplast"
+    },
+    "key": "a",
+    "explanation": "The nucleus controls the cell's activities.",
+    "hint": "It is often compared to a control room.",
+    "fact_ids": [
+     "cell"
+    ],
+    "object_id": "cell:nucleus"
+   },
+   {
+    "id": "science.plant_cell.chloroplast",
+    "topic_id": "science.plant_cell",
+    "lesson_id": "science-lab-stations",
+    "text": "Where does photosynthesis take place?",
+    "options": {
+     "a": "In the nucleus",
+     "b": "In the chloroplasts",
+     "c": "In the mitochondria",
+     "d": "In the vacuole"
+    },
+    "key": "b",
+    "explanation": "Chloroplasts carry out photosynthesis.",
+    "hint": "Look for the green parts.",
+    "fact_ids": [
+     "organelles"
+    ],
+    "object_id": "cell:chloroplast"
+   },
+   {
+    "id": "science.plant_cell.mitochondria",
+    "topic_id": "science.plant_cell",
+    "lesson_id": "science-lab-stations",
+    "text": "What do mitochondria do?",
+    "options": {
+     "a": "Carry out photosynthesis",
+     "b": "Store cell sap",
+     "c": "Release energy from food",
+     "d": "Form the outer wall"
+    },
+    "key": "c",
+    "explanation": "Mitochondria release energy from food.",
+    "hint": "Think about what a cell needs to keep working.",
+    "fact_ids": [
+     "organelles"
+    ],
+    "object_id": "cell:mitochondrion"
+   },
+   {
+    "id": "science.plant_cell.vacuole",
+    "topic_id": "science.plant_cell",
+    "lesson_id": "science-lab-stations",
+    "text": "What helps to keep the plant cell firm and stores cell sap?",
+    "options": {
+     "a": "The nucleus",
+     "b": "A mitochondrion",
+     "c": "A chloroplast",
+     "d": "The vacuole"
+    },
+    "key": "d",
+    "explanation": "The vacuole stores cell sap and helps keep the cell firm.",
+    "hint": "It is the large space in the cell.",
+    "fact_ids": [
+     "organelles"
+    ],
+    "object_id": "cell:vacuole"
+   },
+   {
+    "id": "science.plant_cell.wall",
+    "topic_id": "science.plant_cell",
+    "lesson_id": "science-lab-stations",
+    "text": "Where is the cell wall of a plant cell?",
+    "options": {
+     "a": "Outside the membrane",
+     "b": "Inside the nucleus",
+     "c": "Around each chloroplast",
+     "d": "In the middle of the vacuole"
+    },
+    "key": "a",
+    "explanation": "A plant cell has a cell wall outside its membrane.",
+    "hint": "Start from the outside of the model and work inwards.",
+    "fact_ids": [
+     "cell"
+    ],
+    "object_id": "cell:wall"
+   },
+   {
+    "id": "science.plant_cell.model",
+    "topic_id": "science.plant_cell",
+    "lesson_id": "science-lab-stations",
+    "text": "What should you remember about the colours and sizes in this cell model?",
+    "options": {
+     "a": "The colours and sizes are exact",
+     "b": "The colours are conventional and sizes are not to scale",
+     "c": "Only the sizes are exact, not the colours",
+     "d": "They were measured from one real plant cell"
+    },
+    "key": "b",
+    "explanation": "The model is schematic: organelles are not to scale and the colours are conventional.",
+    "hint": "It is made to be easy to read.",
+    "fact_ids": [
+     "cell_model"
+    ],
+    "object_id": null
+   }
+  ],
+  "history.india.mohenjo_daro": [
+   {
+    "id": "history.india.mohenjo_daro.grid",
+    "topic_id": "history.india.mohenjo_daro",
+    "lesson_id": "history-india-indus",
+    "text": "How were the streets of Harappan cities laid out?",
+    "options": {
+     "a": "On a grid-like plan of straight streets",
+     "b": "In circles around a lake",
+     "c": "In a spiral around one palace",
+     "d": "Without any plan at all"
+    },
+    "key": "a",
+    "explanation": "Cities were laid out on a grid-like plan of straight streets, with houses built of baked brick.",
+    "hint": "Look along the main street and at the corners.",
+    "fact_ids": [
+     "grid"
+    ],
+    "object_id": "street"
+   },
+   {
+    "id": "history.india.mohenjo_daro.drains",
+    "topic_id": "history.india.mohenjo_daro",
+    "lesson_id": "history-india-indus",
+    "text": "What ran along the main streets and was connected to bathrooms in houses?",
+    "options": {
+     "a": "Stone aqueducts",
+     "b": "Covered drains",
+     "c": "Iron pipes",
+     "d": "Open canals for boats"
+    },
+    "key": "b",
+    "explanation": "Covered drains ran along the main streets, and bathrooms in houses were connected to them.",
+    "hint": "Look down at the edge of the street.",
+    "fact_ids": [
+     "drains"
+    ],
+    "object_id": "drain"
+   },
+   {
+    "id": "history.india.mohenjo_daro.wells",
+    "topic_id": "history.india.mohenjo_daro",
+    "lesson_id": "history-india-indus",
+    "text": "Where did many households get their water?",
+    "options": {
+     "a": "From a glacier",
+     "b": "From iron tanks",
+     "c": "From their own wells",
+     "d": "From a tower in the citadel"
+    },
+    "key": "c",
+    "explanation": "Many houses had their own wells and bathing areas.",
+    "hint": "It is close to home and goes down into the ground.",
+    "fact_ids": [
+     "wells"
+    ],
+    "object_id": "well"
+   },
+   {
+    "id": "history.india.mohenjo_daro.bath",
+    "topic_id": "history.india.mohenjo_daro",
+    "lesson_id": "history-india-indus",
+    "text": "What made the Great Bath watertight?",
+    "options": {
+     "a": "Glass tiles and lead",
+     "b": "Cement and steel",
+     "c": "Clay and straw only",
+     "d": "Gypsum plaster and bitumen"
+    },
+    "key": "d",
+    "explanation": "The Great Bath was made watertight with gypsum plaster and a thick layer of bitumen.",
+    "hint": "One of the materials is a kind of natural tar.",
+    "fact_ids": [
+     "bath"
+    ],
+    "object_id": "bath"
+   },
+   {
+    "id": "history.india.mohenjo_daro.bath-use",
+    "topic_id": "history.india.mohenjo_daro",
+    "lesson_id": "history-india-indus",
+    "text": "What can we say about the purpose of the Great Bath?",
+    "options": {
+     "a": "Ritual bathing is an interpretation, with no written record",
+     "b": "A royal inscription explains it was for swimming",
+     "c": "A written record proves that it stored grain",
+     "d": "It is known to have been a fish market"
+    },
+    "key": "a",
+    "explanation": "Most scholars think it was used for special ritual bathing, but no written record tells us its purpose.",
+    "hint": "What kind of evidence do we have, and what is missing?",
+    "fact_ids": [
+     "bath_use"
+    ],
+    "object_id": "bath"
+   },
+   {
+    "id": "history.india.mohenjo_daro.script",
+    "topic_id": "history.india.mohenjo_daro",
+    "lesson_id": "history-india-indus",
+    "text": "What is true of the Indus script today?",
+    "options": {
+     "a": "It has been fully read",
+     "b": "It has not been deciphered",
+     "c": "It is the same as Brahmi",
+     "d": "It was found only in Egypt"
+    },
+    "key": "b",
+    "explanation": "The Indus script has not been deciphered, so we cannot yet read Harappan writing.",
+    "hint": "Ask yourself how much of it anyone can read.",
+    "fact_ids": [
+     "script"
+    ],
+    "object_id": "seal"
+   },
+   {
+    "id": "history.india.mohenjo_daro.citadel",
+    "topic_id": "history.india.mohenjo_daro",
+    "lesson_id": "history-india-indus",
+    "text": "On which side of Mohenjo-daro is the raised citadel area?",
+    "options": {
+     "a": "East",
+     "b": "North",
+     "c": "West",
+     "d": "South"
+    },
+    "key": "c",
+    "explanation": "Mohenjo-daro has a raised citadel area in the west and a larger lower town to the east.",
+    "hint": "The lower town is on the opposite side.",
+    "fact_ids": [
+     "citadel"
+    ],
+    "object_id": "citadel"
+   },
+   {
+    "id": "history.india.mohenjo_daro.granary",
+    "topic_id": "history.india.mohenjo_daro",
+    "lesson_id": "history-india-indus",
+    "text": "Why is the name 'Great Granary' debated?",
+    "options": {
+     "a": "It was found full of wheat",
+     "b": "It lies in another country's city",
+     "c": "Its inscription says 'palace'",
+     "d": "There is no clear evidence it stored grain"
+    },
+    "key": "d",
+    "explanation": "Mortimer Wheeler gave it that name, but there is no clear evidence that the building stored grain.",
+    "hint": "A name is not evidence. What would you want to find inside?",
+    "fact_ids": [
+     "granary"
+    ],
+    "object_id": "granary"
+   },
+   {
+    "id": "history.india.mohenjo_daro.weights",
+    "topic_id": "history.india.mohenjo_daro",
+    "lesson_id": "history-india-indus",
+    "text": "What do weights made to standard sizes suggest?",
+    "options": {
+     "a": "Regulated exchange and trade",
+     "b": "That money was printed on paper",
+     "c": "That weighing was forbidden",
+     "d": "That they were cooking pots"
+    },
+    "key": "a",
+    "explanation": "Cubical chert weights were made to standard sizes, which suggests regulated exchange and trade.",
+    "hint": "Why would a buyer and a seller both want the same weights?",
+    "fact_ids": [
+     "weights"
+    ],
+    "object_id": "weights"
+   }
+  ],
+  "history.india.dholavira": [
+   {
+    "id": "history.india.dholavira.place",
+    "topic_id": "history.india.dholavira",
+    "lesson_id": "history-india-dholavira",
+    "text": "Where is Dholavira?",
+    "options": {
+     "a": "In Kachchh, Gujarat",
+     "b": "In Punjab, by the Ravi",
+     "c": "In the Thar, Rajasthan",
+     "d": "In Sindh, by the Indus"
+    },
+    "key": "a",
+    "explanation": "Dholavira lies in Kachchh, Gujarat.",
+    "hint": "Both streams beside it flow only for part of the year.",
+    "fact_ids": [
+     "setting"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.india.dholavira.streams",
+    "topic_id": "history.india.dholavira",
+    "lesson_id": "history-india-dholavira",
+    "text": "What lies to the north and south of the city?",
+    "options": {
+     "a": "Two snow mountains",
+     "b": "Two seasonal streams",
+     "c": "Two sea harbours",
+     "d": "Two wide rivers that never dry up"
+    },
+    "key": "b",
+    "explanation": "It lies between two seasonal streams: the Mansar to the north and the Manhar to the south.",
+    "hint": "They flow only for part of the year.",
+    "fact_ids": [
+     "setting"
+    ],
+    "object_id": "stream"
+   },
+   {
+    "id": "history.india.dholavira.stone",
+    "topic_id": "history.india.dholavira",
+    "lesson_id": "history-india-dholavira",
+    "text": "What are the surviving buildings of Dholavira made of?",
+    "options": {
+     "a": "Wood",
+     "b": "Glazed tiles",
+     "c": "Stone",
+     "d": "Iron"
+    },
+    "key": "c",
+    "explanation": "Unlike brick-built Mohenjo-daro and Harappa, Dholavira's surviving buildings are made of stone.",
+    "hint": "It differs from brick-built Mohenjo-daro.",
+    "fact_ids": [
+     "stone"
+    ],
+    "object_id": "castle"
+   },
+   {
+    "id": "history.india.dholavira.dams",
+    "topic_id": "history.india.dholavira",
+    "lesson_id": "history-india-dholavira",
+    "text": "What did the check dams do?",
+    "options": {
+     "a": "Kept ships out of the harbour",
+     "b": "Made the streams salty",
+     "c": "Carried carts over the streams",
+     "d": "Diverted rainwater towards the reservoirs"
+    },
+    "key": "d",
+    "explanation": "Check dams on the seasonal streams diverted rainwater towards the city's reservoirs.",
+    "hint": "Follow the water from the stream.",
+    "fact_ids": [
+     "dams"
+    ],
+    "object_id": "dam"
+   },
+   {
+    "id": "history.india.dholavira.reservoirs",
+    "topic_id": "history.india.dholavira",
+    "lesson_id": "history-india-dholavira",
+    "text": "How many reservoirs were built at Dholavira?",
+    "options": {
+     "a": "Sixteen or more",
+     "b": "Exactly one",
+     "c": "Two",
+     "d": "None: the city used only wells"
+    },
+    "key": "a",
+    "explanation": "Sixteen or more reservoirs were built.",
+    "hint": "There were many of them.",
+    "fact_ids": [
+     "reservoirs"
+    ],
+    "object_id": "reservoir"
+   },
+   {
+    "id": "history.india.dholavira.ground",
+    "topic_id": "history.india.dholavira",
+    "lesson_id": "history-india-dholavira",
+    "text": "What was the large open ground used for?",
+    "options": {
+     "a": "It was certainly a market",
+     "b": "Its function is debated",
+     "c": "It was certainly a farm",
+     "d": "Inscriptions call it a school"
+    },
+    "key": "b",
+    "explanation": "It has been interpreted as a ceremonial ground, stadium or market; its function is debated.",
+    "hint": "Several ideas have been proposed.",
+    "fact_ids": [
+     "ground"
+    ],
+    "object_id": "ground"
+   },
+   {
+    "id": "history.india.dholavira.sign",
+    "topic_id": "history.india.dholavira",
+    "lesson_id": "history-india-dholavira",
+    "text": "Why can nobody say what the 'signboard' means?",
+    "options": {
+     "a": "The signs were all erased",
+     "b": "It was written in a secret code by traders",
+     "c": "The Indus script is undeciphered",
+     "d": "It has only pictures of animals"
+    },
+    "key": "c",
+    "explanation": "The board has ten large Indus signs, but the script is undeciphered; even 'signboard' is an interpretation.",
+    "hint": "Think about the writing itself.",
+    "fact_ids": [
+     "signboard"
+    ],
+    "object_id": null
+   }
+  ],
+  "history.india.sanchi": [
+   {
+    "id": "history.india.sanchi.ashoka",
+    "topic_id": "history.india.sanchi",
+    "lesson_id": "history-india-sanchi",
+    "text": "What was the first stupa at Sanchi made of?",
+    "options": {
+     "a": "Brick",
+     "b": "Marble",
+     "c": "Wood",
+     "d": "Iron"
+    },
+    "key": "a",
+    "explanation": "The first stupa was a brick dome built under the Mauryan emperor Ashoka in the 3rd century BCE.",
+    "hint": "The stone casing came later.",
+    "fact_ids": [
+     "ashoka_phase"
+    ],
+    "object_id": "anda"
+   },
+   {
+    "id": "history.india.sanchi.ruler",
+    "topic_id": "history.india.sanchi",
+    "lesson_id": "history-india-sanchi",
+    "text": "Under which ruler was the first stupa built?",
+    "options": {
+     "a": "Akbar",
+     "b": "Ashoka",
+     "c": "Khufu",
+     "d": "Harsha"
+    },
+    "key": "b",
+    "explanation": "The first stupa was built under the Mauryan emperor Ashoka.",
+    "hint": "He was a Mauryan emperor.",
+    "fact_ids": [
+     "ashoka_phase"
+    ],
+    "object_id": "anda"
+   },
+   {
+    "id": "history.india.sanchi.shunga",
+    "topic_id": "history.india.sanchi",
+    "lesson_id": "history-india-sanchi",
+    "text": "What happened to the stupa in the Shunga period?",
+    "options": {
+     "a": "It was moved to another hill",
+     "b": "It was cut down to half its size",
+     "c": "It was nearly doubled and cased in stone",
+     "d": "It was rebuilt in wood"
+    },
+    "key": "c",
+    "explanation": "In the 2nd century BCE the stupa was nearly doubled in size and cased in stone.",
+    "hint": "Compare the two dome outlines.",
+    "fact_ids": [
+     "shunga_phase"
+    ],
+    "object_id": "anda"
+   },
+   {
+    "id": "history.india.sanchi.toranas",
+    "topic_id": "history.india.sanchi",
+    "lesson_id": "history-india-sanchi",
+    "text": "What are the toranas?",
+    "options": {
+     "a": "Stone umbrellas",
+     "b": "Underground rooms",
+     "c": "Iron bells",
+     "d": "Carved stone gateways"
+    },
+    "key": "d",
+    "explanation": "Four carved stone gateways (toranas) were added in the Satavahana period.",
+    "hint": "You pass through one to enter.",
+    "fact_ids": [
+     "toranas"
+    ],
+    "object_id": "torana-south"
+   },
+   {
+    "id": "history.india.sanchi.harmika",
+    "topic_id": "history.india.sanchi",
+    "lesson_id": "history-india-sanchi",
+    "text": "Which part is the square railing on top of the dome?",
+    "options": {
+     "a": "Harmika",
+     "b": "Medhi",
+     "c": "Vedika",
+     "d": "Torana"
+    },
+    "key": "a",
+    "explanation": "The harmika is the square railing on top of the dome, around a shaft with three stacked umbrellas.",
+    "hint": "Look at the very top, around the shaft.",
+    "fact_ids": [
+     "parts"
+    ],
+    "object_id": "harmika"
+   },
+   {
+    "id": "history.india.sanchi.pillar",
+    "topic_id": "history.india.sanchi",
+    "lesson_id": "history-india-sanchi",
+    "text": "What remains in place of the Ashokan pillar?",
+    "options": {
+     "a": "The whole pillar",
+     "b": "Only its lower stump",
+     "c": "Only its lion capital",
+     "d": "Nothing at all"
+    },
+    "key": "b",
+    "explanation": "Only its lower stump remains in place; its lion capital is in the site museum.",
+    "hint": "Look to the right of the south gateway.",
+    "fact_ids": [
+     "pillar"
+    ],
+    "object_id": "pillar"
+   },
+   {
+    "id": "history.india.sanchi.gifts",
+    "topic_id": "history.india.sanchi",
+    "lesson_id": "history-india-sanchi",
+    "text": "What do the inscriptions about gifts from many donors suggest?",
+    "options": {
+     "a": "One king paid for everything",
+     "b": "The stupa was a shop",
+     "c": "Communities supported the monument as well as rulers",
+     "d": "No one ever visited it"
+    },
+    "key": "c",
+    "explanation": "Inscriptions record gifts from many donors, which is evidence that communities as well as rulers supported it.",
+    "hint": "Count who gave, not how much.",
+    "fact_ids": [
+     "inscriptions"
+    ],
+    "object_id": null
+   }
+  ],
+  "history.egypt.giza": [
+   {
+    "id": "history.egypt.giza.khufu",
+    "topic_id": "history.egypt.giza",
+    "lesson_id": "history-ancient-egypt",
+    "text": "For which pharaoh was the Great Pyramid built?",
+    "options": {
+     "a": "Khufu",
+     "b": "Khafre",
+     "c": "Menkaure",
+     "d": "Tutankhamun"
+    },
+    "key": "a",
+    "explanation": "The Great Pyramid was built for the pharaoh Khufu in Egypt's Fourth Dynasty.",
+    "hint": "His name also appears in work-gang marks inside it.",
+    "fact_ids": [
+     "khufu"
+    ],
+    "object_id": "great"
+   },
+   {
+    "id": "history.egypt.giza.height",
+    "topic_id": "history.egypt.giza",
+    "lesson_id": "history-ancient-egypt",
+    "text": "About how tall was the Great Pyramid originally?",
+    "options": {
+     "a": "46 m",
+     "b": "146 m",
+     "c": "230 m",
+     "d": "500 m"
+    },
+    "key": "b",
+    "explanation": "It was originally about 146 m tall and is about 139 m today.",
+    "hint": "It was a little taller than the 139 m it measures today.",
+    "fact_ids": [
+     "size"
+    ],
+    "object_id": "great"
+   },
+   {
+    "id": "history.egypt.giza.menkaure",
+    "topic_id": "history.egypt.giza",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What is true of Menkaure's pyramid?",
+    "options": {
+     "a": "It is the tallest on the plateau",
+     "b": "It was built for Khufu",
+     "c": "It is much smaller than the other two",
+     "d": "It is made of mud"
+    },
+    "key": "c",
+    "explanation": "Three large pyramids stand at Giza; Menkaure's is much smaller.",
+    "hint": "Compare the three from the same spot.",
+    "fact_ids": [
+     "giza_group"
+    ],
+    "object_id": "menkaure"
+   },
+   {
+    "id": "history.egypt.giza.sphinx",
+    "topic_id": "history.egypt.giza",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Which way does the Great Sphinx face?",
+    "options": {
+     "a": "West",
+     "b": "North",
+     "c": "South",
+     "d": "East"
+    },
+    "key": "d",
+    "explanation": "The Great Sphinx faces east.",
+    "hint": "It looks towards the sunrise.",
+    "fact_ids": [
+     "sphinx_facts"
+    ],
+    "object_id": "sphinx"
+   },
+   {
+    "id": "history.egypt.giza.carved",
+    "topic_id": "history.egypt.giza",
+    "lesson_id": "history-ancient-egypt",
+    "text": "How was the Great Sphinx made?",
+    "options": {
+     "a": "Carved from the bedrock",
+     "b": "Built of baked bricks",
+     "c": "Cast in bronze",
+     "d": "Assembled from granite blocks from Aswan"
+    },
+    "key": "a",
+    "explanation": "The Great Sphinx is about 73 m long and about 20 m high, carved from the bedrock.",
+    "hint": "Look at the rock around it.",
+    "fact_ids": [
+     "sphinx_facts"
+    ],
+    "object_id": "sphinx"
+   },
+   {
+    "id": "history.egypt.giza.workers",
+    "topic_id": "history.egypt.giza",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What does evidence from the workers' town and cemetery suggest?",
+    "options": {
+     "a": "That nobody lived near Giza",
+     "b": "Organised, well-fed crews rather than slaves",
+     "c": "That slaves did all of the work",
+     "d": "That only soldiers lived there"
+    },
+    "key": "b",
+    "explanation": "Excavations found a workers' town and cemetery; the evidence suggests organised, well-fed work crews rather than slaves.",
+    "hint": "How were the people cared for?",
+    "fact_ids": [
+     "workers"
+    ],
+    "object_id": "workers"
+   },
+   {
+    "id": "history.egypt.giza.merer",
+    "topic_id": "history.egypt.giza",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What do the papyri of Wadi al-Jarf, including the 'Diary of Merer', record?",
+    "options": {
+     "a": "Recipes for royal feasts",
+     "b": "A map of the stars",
+     "c": "Boats carrying limestone from Tura to Giza",
+     "d": "Wars against other kings"
+    },
+    "key": "c",
+    "explanation": "The papyri record boats carrying limestone from the Tura quarries to Giza late in Khufu's reign.",
+    "hint": "The stone came by water.",
+    "fact_ids": [
+     "merer"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.giza.khafre",
+    "topic_id": "history.egypt.giza",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What can still be seen near the top of Khafre's pyramid?",
+    "options": {
+     "a": "Its golden capstone",
+     "b": "A wooden temple",
+     "c": "A granite statue",
+     "d": "Part of its casing"
+    },
+    "key": "d",
+    "explanation": "Khafre's pyramid still keeps part of its casing near the top.",
+    "hint": "Compare the surface near the top with the rest.",
+    "fact_ids": [
+     "khafre_casing"
+    ],
+    "object_id": "khafre"
+   }
+  ],
+  "history.egypt.great_pyramid": [
+   {
+    "id": "history.egypt.great_pyramid.entrance",
+    "topic_id": "history.egypt.great_pyramid",
+    "lesson_id": "history-ancient-egypt",
+    "text": "On which face of the pyramid is the original entrance?",
+    "options": {
+     "a": "North",
+     "b": "South",
+     "c": "East",
+     "d": "West"
+    },
+    "key": "a",
+    "explanation": "The original entrance is on the north face, about 17-18 m above the base.",
+    "hint": "It is on the same face where a 9 m corridor was confirmed in 2023.",
+    "fact_ids": [
+     "entrance",
+     "nfcorridor"
+    ],
+    "object_id": "entrance"
+   },
+   {
+    "id": "history.egypt.great_pyramid.subterranean",
+    "topic_id": "history.egypt.great_pyramid",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Where does the Descending Passage end?",
+    "options": {
+     "a": "In the King's Chamber",
+     "b": "In an unfinished chamber cut into bedrock",
+     "c": "In the Grand Gallery",
+     "d": "At the Nile"
+    },
+    "key": "b",
+    "explanation": "It ends in an unfinished chamber cut into the bedrock about 27 m below the pyramid's base.",
+    "hint": "It goes down, below the base.",
+    "fact_ids": [
+     "subterranean"
+    ],
+    "object_id": "subterranean"
+   },
+   {
+    "id": "history.egypt.great_pyramid.queens",
+    "topic_id": "history.egypt.great_pyramid",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What do Egyptologists think about the 'Queen's Chamber'?",
+    "options": {
+     "a": "A queen's mummy was found there",
+     "b": "It was Khufu's kitchen",
+     "c": "The name is later, and no queen was buried there",
+     "d": "It was built by Caliph al-Ma'mun"
+    },
+    "key": "c",
+    "explanation": "The name was given later. Egyptologists do not think a queen was buried there.",
+    "hint": "Names can be added long after a building.",
+    "fact_ids": [
+     "queens_name"
+    ],
+    "object_id": "queens"
+   },
+   {
+    "id": "history.egypt.great_pyramid.gallery",
+    "topic_id": "history.egypt.great_pyramid",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What is special about the roof of the Grand Gallery?",
+    "options": {
+     "a": "It is a flat glass roof",
+     "b": "It is made of wood",
+     "c": "It is open to the sky",
+     "d": "It is corbelled, stepping inward in layers"
+    },
+    "key": "d",
+    "explanation": "The Grand Gallery has a corbelled roof that steps inward in seven layers.",
+    "hint": "Look up and follow the layers.",
+    "fact_ids": [
+     "gallery"
+    ],
+    "object_id": "gallery"
+   },
+   {
+    "id": "history.egypt.great_pyramid.kings",
+    "topic_id": "history.egypt.great_pyramid",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Of which stone is the King's Chamber built?",
+    "options": {
+     "a": "Granite",
+     "b": "Sandstone",
+     "c": "Marble",
+     "d": "Limestone"
+    },
+    "key": "a",
+    "explanation": "The King's Chamber is the only room built of granite.",
+    "hint": "Its broken sarcophagus is of the same stone.",
+    "fact_ids": [
+     "kings"
+    ],
+    "object_id": "kings"
+   },
+   {
+    "id": "history.egypt.great_pyramid.coffer",
+    "topic_id": "history.egypt.great_pyramid",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What does the King's Chamber hold?",
+    "options": {
+     "a": "A wooden throne",
+     "b": "A broken granite sarcophagus",
+     "c": "A painted map",
+     "d": "A lion statue"
+    },
+    "key": "b",
+    "explanation": "The King's Chamber holds a broken granite sarcophagus (stone coffer).",
+    "hint": "It is a container made of stone.",
+    "fact_ids": [
+     "kings"
+    ],
+    "object_id": "kings"
+   },
+   {
+    "id": "history.egypt.great_pyramid.void",
+    "topic_id": "history.egypt.great_pyramid",
+    "lesson_id": "history-ancient-egypt",
+    "text": "How was the large void above the Grand Gallery detected in 2017?",
+    "options": {
+     "a": "By a robot that walked into it",
+     "b": "By digging a new tunnel",
+     "c": "By imaging with cosmic-ray muons",
+     "d": "By a satellite photograph"
+    },
+    "key": "c",
+    "explanation": "Muon imaging, using cosmic-ray particles, detected a large void. Nobody has entered it.",
+    "hint": "Nobody has been inside: the method works from a distance.",
+    "fact_ids": [
+     "bigvoid"
+    ],
+    "object_id": "gallery"
+   },
+   {
+    "id": "history.egypt.great_pyramid.plugs",
+    "topic_id": "history.egypt.great_pyramid",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What still sits at the lower end of the Ascending Passage?",
+    "options": {
+     "a": "A wooden door",
+     "b": "A guard statue",
+     "c": "A pool of water",
+     "d": "Three granite plugging blocks"
+    },
+    "key": "d",
+    "explanation": "Three granite plugging blocks still sit at its lower end.",
+    "hint": "They were put there to close the way up.",
+    "fact_ids": [
+     "ascending"
+    ],
+    "object_id": "ascending"
+   }
+  ],
+  "history.egypt.karnak": [
+   {
+    "id": "history.egypt.karnak.nave-1",
+    "topic_id": "history.egypt.karnak",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Which columns carried the highest section of roof?",
+    "options": {
+     "a": "The central rows",
+     "b": "The side rows",
+     "c": "The corner columns only",
+     "d": "Columns outside the hall"
+    },
+    "key": "a",
+    "explanation": "Karnak's hall had 134 sandstone columns. The 12 tallest lined its central aisle and carried the higher part of the roof.",
+    "hint": "Look along the main aisle.",
+    "fact_ids": [
+     "nave"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.karnak.buds-2",
+    "topic_id": "history.egypt.karnak",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What plant inspired the column capitals?",
+    "options": {
+     "a": "Palm",
+     "b": "Papyrus",
+     "c": "Olive",
+     "d": "Acacia"
+    },
+    "key": "b",
+    "explanation": "The central capitals spread like open papyrus flowers. The shorter side columns end in the shape of closed buds.",
+    "hint": "Look at the shape of a flower opening.",
+    "fact_ids": [
+     "buds"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.karnak.windows-3",
+    "topic_id": "history.egypt.karnak",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Where did daylight enter the roofed hall?",
+    "options": {
+     "a": "A glass floor",
+     "b": "Low door slots only",
+     "c": "High windows",
+     "d": "A central courtyard"
+    },
+    "key": "c",
+    "explanation": "The difference in roof height left space for high windows. Daylight entered through vertical stone grilles.",
+    "hint": "Compare the two roof levels.",
+    "fact_ids": [
+     "windows"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.karnak.buds-4",
+    "topic_id": "history.egypt.karnak",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Which shape marks the shorter columns?",
+    "options": {
+     "a": "Open flowers",
+     "b": "Stone feathers",
+     "c": "Pointed pyramids",
+     "d": "Closed buds"
+    },
+    "key": "d",
+    "explanation": "The central capitals spread like open papyrus flowers. The shorter side columns end in the shape of closed buds.",
+    "hint": "Compare the top of a side column with one in the nave.",
+    "fact_ids": [
+     "buds"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.karnak.windows-5",
+    "topic_id": "history.egypt.karnak",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What screened the clerestory openings?",
+    "options": {
+     "a": "Stone grilles",
+     "b": "Copper mirrors",
+     "c": "Woven sails",
+     "d": "Glass panels"
+    },
+    "key": "a",
+    "explanation": "The difference in roof height left space for high windows. Daylight entered through vertical stone grilles.",
+    "hint": "Look at the vertical divisions in an opening.",
+    "fact_ids": [
+     "windows"
+    ],
+    "object_id": null
+   }
+  ],
+  "history.egypt.aswan": [
+   {
+    "id": "history.egypt.aswan.shaft-1",
+    "topic_id": "history.egypt.aswan",
+    "lesson_id": "history-ancient-egypt",
+    "text": "How was the shaft of an obelisk made?",
+    "options": {
+     "a": "From one piece of stone",
+     "b": "From stacked drums",
+     "c": "From brick courses",
+     "d": "From bundled reeds"
+    },
+    "key": "a",
+    "explanation": "An obelisk was cut from a single piece of stone. The unfinished shaft lies in an Aswan quarry and would have stood around 42 metres tall.",
+    "hint": "Follow the shaft from end to end.",
+    "fact_ids": [
+     "shaft"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.aswan.fissure-2",
+    "topic_id": "history.egypt.aswan",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Why did work on this obelisk stop?",
+    "options": {
+     "a": "The tip was gilded",
+     "b": "The stone had fissures",
+     "c": "Its base was buried by a flood",
+     "d": "The quarry ran out of tools"
+    },
+    "key": "b",
+    "explanation": "Fissures in the stone led workers to abandon this obelisk before they freed it from the quarry.",
+    "hint": "Inspect the line crossing the stone.",
+    "fact_ids": [
+     "fissure"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.aswan.tip-3",
+    "topic_id": "history.egypt.aswan",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What is the pointed top of an obelisk called?",
+    "options": {
+     "a": "A capital",
+     "b": "A lintel",
+     "c": "A pyramidion",
+     "d": "A clerestory"
+    },
+    "key": "c",
+    "explanation": "A finished obelisk has a rectangular shaft and a pointed pyramidion. The tip was associated with sunlight.",
+    "hint": "Think of a small pyramid shape.",
+    "fact_ids": [
+     "tip"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.aswan.shaft-4",
+    "topic_id": "history.egypt.aswan",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Where can the unfinished monument be seen?",
+    "options": {
+     "a": "On a temple roof",
+     "b": "Inside a pyramid",
+     "c": "Beside a harbour crane",
+     "d": "In its quarry"
+    },
+    "key": "d",
+    "explanation": "An obelisk was cut from a single piece of stone. The unfinished shaft lies in an Aswan quarry and would have stood around 42 metres tall.",
+    "hint": "Did this stone ever leave the place where it was cut?",
+    "fact_ids": [
+     "shaft"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.aswan.tip-5",
+    "topic_id": "history.egypt.aswan",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What was the tip associated with?",
+    "options": {
+     "a": "Sunlight",
+     "b": "A river flood",
+     "c": "The harvest",
+     "d": "The night sky"
+    },
+    "key": "a",
+    "explanation": "A finished obelisk has a rectangular shaft and a pointed pyramidion. The tip was associated with sunlight.",
+    "hint": "Think of light reflecting from a finished point.",
+    "fact_ids": [
+     "tip"
+    ],
+    "object_id": null
+   }
+  ],
+  "history.egypt.nile": [
+   {
+    "id": "history.egypt.nile.kemet",
+    "topic_id": "history.egypt.nile",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What did the Egyptian name 'Kemet' mean?",
+    "options": {
+     "a": "The black land",
+     "b": "The red desert",
+     "c": "The long river",
+     "d": "The white wall"
+    },
+    "key": "a",
+    "explanation": "Egyptians called the fertile valley 'Kemet', the black land, after the dark silt.",
+    "hint": "Think of the colour of the silt.",
+    "fact_ids": [
+     "kemet"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.nile.silt",
+    "topic_id": "history.egypt.nile",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What did the Nile's flood leave behind in the valley?",
+    "options": {
+     "a": "White sand",
+     "b": "Dark silt",
+     "c": "Salt",
+     "d": "Granite blocks"
+    },
+    "key": "b",
+    "explanation": "The Nile's flood left dark silt behind, and the fertile valley was named after it.",
+    "hint": "It is the reason for the name Kemet.",
+    "fact_ids": [
+     "kemet"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.nile.akhet",
+    "topic_id": "history.egypt.nile",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Which season was the time of the flood?",
+    "options": {
+     "a": "Peret",
+     "b": "Shemu",
+     "c": "Akhet",
+     "d": "Kemet"
+    },
+    "key": "c",
+    "explanation": "Akhet was the flood, Peret the growing season and Shemu the harvest.",
+    "hint": "It came before the season of growing.",
+    "fact_ids": [
+     "seasons"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.nile.peret",
+    "topic_id": "history.egypt.nile",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What happened in the season called Peret?",
+    "options": {
+     "a": "The river flooded",
+     "b": "The harvest was brought in",
+     "c": "Snow covered the valley",
+     "d": "Crops were growing"
+    },
+    "key": "d",
+    "explanation": "Peret was the growing season.",
+    "hint": "It came after the flood.",
+    "fact_ids": [
+     "seasons"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.nile.shemu",
+    "topic_id": "history.egypt.nile",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Which season was the harvest?",
+    "options": {
+     "a": "Shemu",
+     "b": "Akhet",
+     "c": "Peret",
+     "d": "Tura"
+    },
+    "key": "a",
+    "explanation": "Shemu was the harvest.",
+    "hint": "It is the last of the three seasons.",
+    "fact_ids": [
+     "seasons"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.nile.boats",
+    "topic_id": "history.egypt.nile",
+    "lesson_id": "history-ancient-egypt",
+    "text": "How did limestone travel from the Tura quarries to Giza late in Khufu's reign?",
+    "options": {
+     "a": "By camel",
+     "b": "By boat",
+     "c": "By railway",
+     "d": "By cart over a mountain"
+    },
+    "key": "b",
+    "explanation": "Papyri including the 'Diary of Merer' record boats carrying limestone from Tura to Giza.",
+    "hint": "The river was the road.",
+    "fact_ids": [
+     "merer"
+    ],
+    "object_id": null
+   }
+  ],
+  "history.egypt.evidence": [
+   {
+    "id": "history.egypt.evidence.marks",
+    "topic_id": "history.egypt.evidence",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Which evidence inside the pyramid carries Khufu's name?",
+    "options": {
+     "a": "Painted work-gang marks in the relieving chambers",
+     "b": "A letter on paper in the Queen's Chamber",
+     "c": "A gold plate on the capstone",
+     "d": "A carving on the Sphinx"
+    },
+    "key": "a",
+    "explanation": "Painted work-gang marks inside the relieving chambers include Khufu's name.",
+    "hint": "Look above the King's Chamber.",
+    "fact_ids": [
+     "relieving"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.evidence.ramps",
+    "topic_id": "history.egypt.evidence",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What is still debated about how the blocks were raised?",
+    "options": {
+     "a": "Whether the blocks were heavy",
+     "b": "Which ramp design was used",
+     "c": "Whether the pyramid exists",
+     "d": "Whether it has any stone blocks"
+    },
+    "key": "b",
+    "explanation": "Most scholars think ramps were used, but which design was used is still debated.",
+    "hint": "Most scholars agree on the general method, not on its details.",
+    "fact_ids": [
+     "ramps"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.evidence.void",
+    "topic_id": "history.egypt.evidence",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What do we know about the purpose of the large void found in 2017?",
+    "options": {
+     "a": "It was a treasure room",
+     "b": "It was a second tomb",
+     "c": "Nothing certain: it is unknown",
+     "d": "It was a ventilation fan room"
+    },
+    "key": "c",
+    "explanation": "Its exact shape and purpose are unknown and nobody has entered it.",
+    "hint": "Detecting a space is not the same as explaining it.",
+    "fact_ids": [
+     "bigvoid"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.evidence.capstone",
+    "topic_id": "history.egypt.evidence",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What was the top stone of the Great Pyramid made of?",
+    "options": {
+     "a": "Gold",
+     "b": "Red granite",
+     "c": "Copper",
+     "d": "It is not known"
+    },
+    "key": "d",
+    "explanation": "The top stone was already missing in classical times, and what it was made of is not known.",
+    "hint": "What can be said about something that is missing?",
+    "fact_ids": [
+     "capstone"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.evidence.tunnel",
+    "topic_id": "history.egypt.evidence",
+    "lesson_id": "history-ancient-egypt",
+    "text": "Who dug the lower tunnel that visitors use today?",
+    "options": {
+     "a": "Tradition says Caliph al-Ma'mun's men, but it is not proven",
+     "b": "An inscription proves that Khufu's men dug it",
+     "c": "It is proven that robots dug it in 1993",
+     "d": "It is certain that Howard Vyse dug it in 1837"
+    },
+    "key": "a",
+    "explanation": "It is traditionally said to have been dug for Caliph al-Ma'mun in the 9th century CE. That is a tradition, not proven.",
+    "hint": "Is a tradition the same as proof?",
+    "fact_ids": [
+     "tunnel"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.evidence.sphinx",
+    "topic_id": "history.egypt.evidence",
+    "lesson_id": "history-ancient-egypt",
+    "text": "How should we describe the claim that the Sphinx belongs to Khafre?",
+    "options": {
+     "a": "A fact written on the Sphinx itself",
+     "b": "The usual attribution, but an interpretation",
+     "c": "Proven by a papyrus",
+     "d": "An idea nobody accepts"
+    },
+    "key": "b",
+    "explanation": "It is usually attributed to Khafre, but this is an interpretation.",
+    "hint": "Separate what is carved there from what is concluded.",
+    "fact_ids": [
+     "sphinx"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "history.egypt.evidence.shafts",
+    "topic_id": "history.egypt.evidence",
+    "lesson_id": "history-ancient-egypt",
+    "text": "What were the narrow shafts of the Queen's Chamber for?",
+    "options": {
+     "a": "They were drains",
+     "b": "They were proven to be lifts",
+     "c": "It is still debated",
+     "d": "They carried cables"
+    },
+    "key": "c",
+    "explanation": "Narrow shafts lead from the Queen's Chamber, and what they were for is still debated.",
+    "hint": "Is there agreement among researchers?",
+    "fact_ids": [
+     "shafts"
+    ],
+    "object_id": null
+   }
+  ],
+  "geography.ganga": [
+   {
+    "id": "geography.ganga.source",
+    "topic_id": "geography.ganga",
+    "lesson_id": "geography-explorer",
+    "text": "From which glacier does the Ganga rise, as the Bhagirathi?",
+    "options": {
+     "a": "Gangotri",
+     "b": "Siachen",
+     "c": "Zemu",
+     "d": "Baltoro"
+    },
+    "key": "a",
+    "explanation": "The Ganga rises from the Gangotri glacier (Gaumukh) as the Bhagirathi.",
+    "hint": "Its snout is called Gaumukh.",
+    "fact_ids": [
+     "ganga"
+    ],
+    "object_id": "field:gaumukh"
+   },
+   {
+    "id": "geography.ganga.devprayag",
+    "topic_id": "geography.ganga",
+    "lesson_id": "geography-explorer",
+    "text": "Where does the Bhagirathi meet the Alaknanda and become the Ganga?",
+    "options": {
+     "a": "Haridwar",
+     "b": "Devprayag",
+     "c": "Varanasi",
+     "d": "Gaumukh"
+    },
+    "key": "b",
+    "explanation": "It becomes the Ganga where it meets the Alaknanda at Devprayag.",
+    "hint": "It is the stop after Gaumukh on the field trip.",
+    "fact_ids": [
+     "ganga"
+    ],
+    "object_id": "field:devprayag"
+   },
+   {
+    "id": "geography.ganga.plains",
+    "topic_id": "geography.ganga",
+    "lesson_id": "geography-explorer",
+    "text": "What built the Northern Plains?",
+    "options": {
+     "a": "Lava from volcanoes",
+     "b": "Wind-blown desert sand",
+     "c": "Alluvium laid down by rivers",
+     "d": "Coral from the sea"
+    },
+    "key": "c",
+    "explanation": "They are built from alluvium laid down by the Indus, Ganga and Brahmaputra river systems.",
+    "hint": "Look at what the rivers carry.",
+    "fact_ids": [
+     "plains"
+    ],
+    "object_id": "field:varanasi"
+   },
+   {
+    "id": "geography.ganga.fertile",
+    "topic_id": "geography.ganga",
+    "lesson_id": "geography-explorer",
+    "text": "How are the soils of the Northern Plains described?",
+    "options": {
+     "a": "Too salty to farm",
+     "b": "Frozen all year",
+     "c": "Made only of sand",
+     "d": "Very fertile"
+    },
+    "key": "d",
+    "explanation": "The plains are built of alluvium and are very fertile.",
+    "hint": "Think of the farms around Varanasi.",
+    "fact_ids": [
+     "plains"
+    ],
+    "object_id": "field:varanasi"
+   },
+   {
+    "id": "geography.ganga.mouth",
+    "topic_id": "geography.ganga",
+    "lesson_id": "geography-explorer",
+    "text": "Which large river does the Ganga join in Bangladesh?",
+    "options": {
+     "a": "Brahmaputra",
+     "b": "Indus",
+     "c": "Godavari",
+     "d": "Narmada"
+    },
+    "key": "a",
+    "explanation": "The Ganga joins the Brahmaputra in Bangladesh and reaches the Bay of Bengal.",
+    "hint": "That river also enters India in Arunachal Pradesh.",
+    "fact_ids": [
+     "ganga_mouth",
+     "brahmaputra"
+    ],
+    "object_id": "field:sundarbans"
+   },
+   {
+    "id": "geography.ganga.sundarbans",
+    "topic_id": "geography.ganga",
+    "lesson_id": "geography-explorer",
+    "text": "Where do the Sundarbans lie?",
+    "options": {
+     "a": "At the Ganga's glacier",
+     "b": "In the Ganga's vast delta",
+     "c": "In the Thar Desert",
+     "d": "On the Deccan Plateau"
+    },
+    "key": "b",
+    "explanation": "The Sundarbans lie in the Ganga's vast delta, where it reaches the Bay of Bengal.",
+    "hint": "It is at the end of the journey.",
+    "fact_ids": [
+     "ganga_mouth"
+    ],
+    "object_id": "field:sundarbans"
+   },
+   {
+    "id": "geography.ganga.length",
+    "topic_id": "geography.ganga",
+    "lesson_id": "geography-explorer",
+    "text": "About how long is the Ganga?",
+    "options": {
+     "a": "525 km",
+     "b": "1,000 km",
+     "c": "2,525 km",
+     "d": "6,650 km"
+    },
+    "key": "c",
+    "explanation": "The Ganga is about 2,525 km long.",
+    "hint": "It is shorter than the Nile, which is about 6,650 km.",
+    "fact_ids": [
+     "ganga",
+     "nile_amazon"
+    ],
+    "object_id": null
+   }
+  ],
+  "geography.monsoon": [
+   {
+    "id": "geography.monsoon.share",
+    "topic_id": "geography.monsoon",
+    "lesson_id": "geography-explorer",
+    "text": "About how much of India's annual rainfall does the south-west monsoon bring?",
+    "options": {
+     "a": "75%",
+     "b": "10%",
+     "c": "25%",
+     "d": "50%"
+    },
+    "key": "a",
+    "explanation": "The south-west monsoon (June-September) brings about 75% of India's annual rainfall.",
+    "hint": "It is most of the year's rain.",
+    "fact_ids": [
+     "sw_monsoon"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.monsoon.kerala",
+    "topic_id": "geography.monsoon",
+    "lesson_id": "geography-explorer",
+    "text": "When is the normal onset of the south-west monsoon over Kerala?",
+    "options": {
+     "a": "1 January",
+     "b": "1 June",
+     "c": "1 March",
+     "d": "1 October"
+    },
+    "key": "b",
+    "explanation": "Its normal onset over Kerala is 1 June.",
+    "hint": "It is the first day of the south-west monsoon months.",
+    "fact_ids": [
+     "sw_monsoon"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.monsoon.orographic",
+    "topic_id": "geography.monsoon",
+    "lesson_id": "geography-explorer",
+    "text": "What blocks the moist Arabian Sea branch and brings heavy rain to one side?",
+    "options": {
+     "a": "The Eastern Ghats",
+     "b": "The Thar Desert",
+     "c": "The Western Ghats",
+     "d": "The Sundarbans"
+    },
+    "key": "c",
+    "explanation": "The Western Ghats block the moist Arabian Sea branch, giving heavy rain on their western side.",
+    "hint": "It is the mountain range behind the western coast.",
+    "fact_ids": [
+     "orographic"
+    ],
+    "object_id": "field:ghats"
+   },
+   {
+    "id": "geography.monsoon.shadow",
+    "topic_id": "geography.monsoon",
+    "lesson_id": "geography-explorer",
+    "text": "What is the Deccan beyond the Western Ghats called because less rain reaches it?",
+    "options": {
+     "a": "A flood plain",
+     "b": "A delta",
+     "c": "A glacier valley",
+     "d": "A rain-shadow area"
+    },
+    "key": "d",
+    "explanation": "The Deccan beyond the Ghats lies in a rain-shadow area.",
+    "hint": "Think of what a hill does to light behind it.",
+    "fact_ids": [
+     "orographic"
+    ],
+    "object_id": "field:ghats"
+   },
+   {
+    "id": "geography.monsoon.branches",
+    "topic_id": "geography.monsoon",
+    "lesson_id": "geography-explorer",
+    "text": "Which are the two branches of the monsoon?",
+    "options": {
+     "a": "Arabian Sea and Bay of Bengal",
+     "b": "Pacific and Arctic",
+     "c": "Himalayan and Thar",
+     "d": "Red Sea and Caspian Sea"
+    },
+    "key": "a",
+    "explanation": "The monsoon has an Arabian Sea branch and a Bay of Bengal branch.",
+    "hint": "One sea is on each side of the peninsula.",
+    "fact_ids": [
+     "branches"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.monsoon.north-east",
+    "topic_id": "geography.monsoon",
+    "lesson_id": "geography-explorer",
+    "text": "Which monsoon is Tamil Nadu's main rainy season?",
+    "options": {
+     "a": "The south-west monsoon",
+     "b": "The north-east monsoon",
+     "c": "Neither monsoon",
+     "d": "The Arabian Sea branch"
+    },
+    "key": "b",
+    "explanation": "The north-east monsoon (October-December) is Tamil Nadu's main rainy season.",
+    "hint": "It comes late in the year.",
+    "fact_ids": [
+     "ne_monsoon"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.monsoon.ghats",
+    "topic_id": "geography.monsoon",
+    "lesson_id": "geography-explorer",
+    "text": "How do the Western Ghats differ from the Eastern Ghats?",
+    "options": {
+     "a": "They are lower and broken up",
+     "b": "They are made of coral",
+     "c": "They are continuous and higher",
+     "d": "They lie in Tibet"
+    },
+    "key": "c",
+    "explanation": "The Western Ghats are continuous and average about 1,000 m; the Eastern Ghats are discontinuous and lower.",
+    "hint": "Compare their heights.",
+    "fact_ids": [
+     "ghats"
+    ],
+    "object_id": "field:ghats"
+   }
+  ],
+  "geography.landforms": [
+   {
+    "id": "geography.landforms.fold",
+    "topic_id": "geography.landforms",
+    "lesson_id": "geography-explorer",
+    "text": "What kind of mountains are the Himalayas?",
+    "options": {
+     "a": "Young fold mountains",
+     "b": "Old volcanoes",
+     "c": "Coral reefs",
+     "d": "Sand dunes"
+    },
+    "key": "a",
+    "explanation": "The Himalayas are young fold mountains, among the highest in the world.",
+    "hint": "Think of layers of rock being squeezed.",
+    "fact_ids": [
+     "himalayas"
+    ],
+    "object_id": "field:gaumukh"
+   },
+   {
+    "id": "geography.landforms.collision",
+    "topic_id": "geography.landforms",
+    "lesson_id": "geography-explorer",
+    "text": "How did the Himalayas form?",
+    "options": {
+     "a": "A volcano erupted in Tibet",
+     "b": "The Indian landmass collided with Eurasia",
+     "c": "Wind piled up desert sand",
+     "d": "A river laid down alluvium"
+    },
+    "key": "b",
+    "explanation": "They formed when the Indian landmass collided with Eurasia, about 50-55 million years ago.",
+    "hint": "Two large pieces of land were involved.",
+    "fact_ids": [
+     "collision"
+    ],
+    "object_id": "field:gaumukh"
+   },
+   {
+    "id": "geography.landforms.thar",
+    "topic_id": "geography.landforms",
+    "lesson_id": "geography-explorer",
+    "text": "Where does the Thar Desert lie?",
+    "options": {
+     "a": "South of the Deccan",
+     "b": "East of the Sundarbans",
+     "c": "North-west of the Aravali hills",
+     "d": "On the Coromandel coast"
+    },
+    "key": "c",
+    "explanation": "The Thar (Great Indian) Desert lies north-west of the Aravali hills.",
+    "hint": "Think of western Rajasthan.",
+    "fact_ids": [
+     "thar"
+    ],
+    "object_id": "field:thar"
+   },
+   {
+    "id": "geography.landforms.rain",
+    "topic_id": "geography.landforms",
+    "lesson_id": "geography-explorer",
+    "text": "How much rain does western Rajasthan receive in a year?",
+    "options": {
+     "a": "About 100 cm",
+     "b": "About 200 cm",
+     "c": "More than 400 cm",
+     "d": "Less than 20 cm"
+    },
+    "key": "d",
+    "explanation": "Western Rajasthan receives less than 20 cm of rain a year.",
+    "hint": "It is desert land.",
+    "fact_ids": [
+     "thar"
+    ],
+    "object_id": "field:thar"
+   },
+   {
+    "id": "geography.landforms.deccan",
+    "topic_id": "geography.landforms",
+    "lesson_id": "geography-explorer",
+    "text": "Which ancient land was the Deccan Plateau a part of?",
+    "options": {
+     "a": "Gondwana",
+     "b": "Eurasia",
+     "c": "Antarctica alone",
+     "d": "The Himalaya"
+    },
+    "key": "a",
+    "explanation": "The Peninsular (Deccan) Plateau is part of ancient Gondwana land, one of the oldest landmasses.",
+    "hint": "It is one of the oldest landmasses.",
+    "fact_ids": [
+     "deccan"
+    ],
+    "object_id": "field:deccan"
+   },
+   {
+    "id": "geography.landforms.rocks",
+    "topic_id": "geography.landforms",
+    "lesson_id": "geography-explorer",
+    "text": "What is the Deccan Plateau made of?",
+    "options": {
+     "a": "Coral",
+     "b": "Old metamorphic and granite rocks",
+     "c": "Fresh river mud",
+     "d": "Ice and gravel"
+    },
+    "key": "b",
+    "explanation": "It is made of old metamorphic and granite rocks.",
+    "hint": "They are old, hard rocks.",
+    "fact_ids": [
+     "deccan"
+    ],
+    "object_id": "field:deccan"
+   }
+  ],
+  "geography.globe": [
+   {
+    "id": "geography.globe.indus",
+    "topic_id": "geography.globe",
+    "lesson_id": "geography-explorer",
+    "text": "Into which sea does the Indus flow?",
+    "options": {
+     "a": "The Arabian Sea",
+     "b": "The Bay of Bengal",
+     "c": "The Red Sea",
+     "d": "The Caspian Sea"
+    },
+    "key": "a",
+    "explanation": "The Indus flows into the Arabian Sea near Karachi.",
+    "hint": "Its mouth is near Karachi.",
+    "fact_ids": [
+     "indus"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.globe.brahmaputra",
+    "topic_id": "geography.globe",
+    "lesson_id": "geography-explorer",
+    "text": "Where does the Brahmaputra rise, as the Yarlung Tsangpo?",
+    "options": {
+     "a": "Kerala",
+     "b": "Tibet",
+     "c": "Rajasthan",
+     "d": "Sri Lanka"
+    },
+    "key": "b",
+    "explanation": "The Brahmaputra rises in Tibet as the Yarlung Tsangpo.",
+    "hint": "The Indus rises there too, near Lake Mansarovar.",
+    "fact_ids": [
+     "brahmaputra"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.globe.lakshadweep",
+    "topic_id": "geography.globe",
+    "lesson_id": "geography-explorer",
+    "text": "What is the origin of the Lakshadweep islands?",
+    "options": {
+     "a": "Volcanic ash",
+     "b": "River silt",
+     "c": "Coral",
+     "d": "Blown sand"
+    },
+    "key": "c",
+    "explanation": "The Lakshadweep islands are of coral origin.",
+    "hint": "Their origin differs from that of the Andaman and Nicobar Islands.",
+    "fact_ids": [
+     "islands"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.globe.andaman",
+    "topic_id": "geography.globe",
+    "lesson_id": "geography-explorer",
+    "text": "What are the Andaman and Nicobar Islands?",
+    "options": {
+     "a": "Pieces of river delta",
+     "b": "Desert dunes",
+     "c": "Islands of coral origin",
+     "d": "Peaks of a submerged mountain chain"
+    },
+    "key": "d",
+    "explanation": "They are peaks of a submerged mountain chain.",
+    "hint": "Most of the land they belong to lies underwater.",
+    "fact_ids": [
+     "islands"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.globe.barren",
+    "topic_id": "geography.globe",
+    "lesson_id": "geography-explorer",
+    "text": "Which is India's only active volcano?",
+    "options": {
+     "a": "Barren Island",
+     "b": "Anaimudi",
+     "c": "Lakshadweep",
+     "d": "Gaumukh"
+    },
+    "key": "a",
+    "explanation": "Barren Island is India's only active volcano.",
+    "hint": "It is in the sea, with the Andaman and Nicobar Islands.",
+    "fact_ids": [
+     "islands"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.globe.coast",
+    "topic_id": "geography.globe",
+    "lesson_id": "geography-explorer",
+    "text": "Which rivers have deltas on the eastern coastal plain?",
+    "options": {
+     "a": "Indus, Nile, Amazon and Siang",
+     "b": "Mahanadi, Godavari, Krishna and Kaveri",
+     "c": "Konkan, Malabar, Anaimudi and Thar",
+     "d": "Bhagirathi, Alaknanda, Mansar and Manhar"
+    },
+    "key": "b",
+    "explanation": "The broader eastern coastal plain holds the Mahanadi, Godavari, Krishna and Kaveri deltas.",
+    "hint": "Look along the broader coast, not the Konkan and Malabar side.",
+    "fact_ids": [
+     "coasts"
+    ],
+    "object_id": null
+   }
+  ],
+  "geography.terrain": [
+   {
+    "id": "geography.terrain.data",
+    "topic_id": "geography.terrain",
+    "lesson_id": "geography-explorer",
+    "text": "What is the terrain view built from?",
+    "options": {
+     "a": "Elevation data such as SRTM",
+     "b": "Photographs from a balloon",
+     "c": "A painting of India",
+     "d": "Old trade maps"
+    },
+    "key": "a",
+    "explanation": "The terrain view is built from elevation data (SRTM, GMTED2010 and ETOPO1).",
+    "hint": "Its raw material is a set of heights.",
+    "fact_ids": [
+     "terrain_data"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.terrain.exaggerated",
+    "topic_id": "geography.terrain",
+    "lesson_id": "geography-explorer",
+    "text": "Why does the relief look taller than it really is?",
+    "options": {
+     "a": "The mountains have grown since",
+     "b": "It is vertically exaggerated to be readable",
+     "c": "The data are in feet",
+     "d": "The camera is upside down"
+    },
+    "key": "b",
+    "explanation": "The relief is vertically exaggerated so it is readable. It is not survey grade.",
+    "hint": "It is a choice made for the viewer.",
+    "fact_ids": [
+     "terrain_data"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.terrain.order",
+    "topic_id": "geography.terrain",
+    "lesson_id": "geography-explorer",
+    "text": "Which of the three Himalayan ranges is the highest?",
+    "options": {
+     "a": "Himachal",
+     "b": "Shiwaliks",
+     "c": "Himadri",
+     "d": "Aravali"
+    },
+    "key": "c",
+    "explanation": "The Himadri (Greater Himalaya) averages about 6,100 m, far above the Shiwaliks at about 600 m.",
+    "hint": "It is also called the Greater Himalaya.",
+    "fact_ids": [
+     "himalaya_ranges"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.terrain.shiwaliks",
+    "topic_id": "geography.terrain",
+    "lesson_id": "geography-explorer",
+    "text": "About how high are the Shiwaliks?",
+    "options": {
+     "a": "60 m",
+     "b": "2,500 m",
+     "c": "6,100 m",
+     "d": "600 m"
+    },
+    "key": "d",
+    "explanation": "The Shiwaliks are about 600 m.",
+    "hint": "They are much lower than the Himadri.",
+    "fact_ids": [
+     "himalaya_ranges"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.terrain.plains",
+    "topic_id": "geography.terrain",
+    "lesson_id": "geography-explorer",
+    "text": "Which landform covers more than 7 lakh sq km and is built from alluvium?",
+    "options": {
+     "a": "The Northern Plains",
+     "b": "The Deccan Plateau",
+     "c": "The Thar Desert",
+     "d": "The Himadri"
+    },
+    "key": "a",
+    "explanation": "The Northern Plains cover more than 7 lakh sq km and are built from alluvium.",
+    "hint": "Rivers built it.",
+    "fact_ids": [
+     "plains"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.terrain.anaimudi",
+    "topic_id": "geography.terrain",
+    "lesson_id": "geography-explorer",
+    "text": "Which peak of the Western Ghats is 2,695 m high?",
+    "options": {
+     "a": "Gaumukh",
+     "b": "Anaimudi",
+     "c": "Barren Island",
+     "d": "Himachal"
+    },
+    "key": "b",
+    "explanation": "Anaimudi, in the Western Ghats, is 2,695 m high.",
+    "hint": "The other three names are not peaks of the Western Ghats.",
+    "fact_ids": [
+     "ghats"
+    ],
+    "object_id": null
+   }
+  ],
+  "geography.continents": [
+   {
+    "id": "geography.continents.continents",
+    "topic_id": "geography.continents",
+    "lesson_id": "geography-explorer",
+    "text": "How many continents are there?",
+    "options": {
+     "a": "Seven",
+     "b": "Five",
+     "c": "Six",
+     "d": "Nine"
+    },
+    "key": "a",
+    "explanation": "There are seven continents: Asia, Africa, North America, South America, Antarctica, Europe and Australia.",
+    "hint": "Count them on the globe, and do not forget the icy one.",
+    "fact_ids": [
+     "continents"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.continents.oceans",
+    "topic_id": "geography.continents",
+    "lesson_id": "geography-explorer",
+    "text": "How many oceans are there?",
+    "options": {
+     "a": "Three",
+     "b": "Five",
+     "c": "Four",
+     "d": "Seven"
+    },
+    "key": "b",
+    "explanation": "There are five oceans: the Pacific, Atlantic, Indian, Southern and Arctic.",
+    "hint": "Remember the ones around both poles.",
+    "fact_ids": [
+     "oceans"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.continents.largest",
+    "topic_id": "geography.continents",
+    "lesson_id": "geography-explorer",
+    "text": "Which ocean is the largest and deepest?",
+    "options": {
+     "a": "Atlantic",
+     "b": "Indian",
+     "c": "Pacific",
+     "d": "Arctic"
+    },
+    "key": "c",
+    "explanation": "The Pacific is the largest and deepest ocean.",
+    "hint": "It is not the one named after India, and it is not a polar one.",
+    "fact_ids": [
+     "oceans"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.continents.not",
+    "topic_id": "geography.continents",
+    "lesson_id": "geography-explorer",
+    "text": "Which of these is not a continent?",
+    "options": {
+     "a": "Antarctica",
+     "b": "Australia",
+     "c": "Europe",
+     "d": "Arctic"
+    },
+    "key": "d",
+    "explanation": "The Arctic is one of the five oceans; Antarctica, Australia and Europe are continents.",
+    "hint": "One of them is a body of water.",
+    "fact_ids": [
+     "continents",
+     "oceans"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.continents.amazon",
+    "topic_id": "geography.continents",
+    "lesson_id": "geography-explorer",
+    "text": "Which of these rivers carries by far the most water?",
+    "options": {
+     "a": "Amazon",
+     "b": "Nile",
+     "c": "Indus",
+     "d": "Ganga"
+    },
+    "key": "a",
+    "explanation": "The Amazon carries by far the most water.",
+    "hint": "The longest river and the one with the most water need not be the same.",
+    "fact_ids": [
+     "nile_amazon"
+    ],
+    "object_id": null
+   },
+   {
+    "id": "geography.continents.debate",
+    "topic_id": "geography.continents",
+    "lesson_id": "geography-explorer",
+    "text": "Which is longer, the Nile or the Amazon?",
+    "options": {
+     "a": "The Nile, without doubt",
+     "b": "It is debated",
+     "c": "The Amazon, without doubt",
+     "d": "They are exactly equal"
+    },
+    "key": "b",
+    "explanation": "The Nile (about 6,650 km) and the Amazon (about 6,437 km) are the longest rivers; which is longer is debated.",
+    "hint": "Do all measurements agree?",
+    "fact_ids": [
+     "nile_amazon"
+    ],
+    "object_id": null
+   }
+  ]
+ }
+}

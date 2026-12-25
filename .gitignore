@@ -1,0 +1,40 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Runtime data and reports
+*.db
+backend/data/*.db
+playwright-report/
+test-results/
+
+# Local deployment values
+deploy/*/.env
+
+# Read-only source kit
+_reference/
+SEEKHSCAPE_BUILD_KIT/
+SEEKHSCAPE_REBUILD_KIT/
+
+# frontend NOVA working copy
+frontend/SEEKHSCAPE_REBUILD_SPEC.md
+frontend/.nova/

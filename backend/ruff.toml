@@ -1,0 +1,10 @@
+target-version = "py312"
+line-length = 180
+
+[lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM"]
+ignore = ["B008", "B023", "E501", "E731", "SIM905", "UP017"]
+
+[lint.per-file-ignores]
+"app/tests/**" = ["S101", "S105", "S106", "S108", "E402"]
+"app/content/**" = ["E402", "E743"]

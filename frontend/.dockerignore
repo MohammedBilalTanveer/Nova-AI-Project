@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+dist/
+playwright-report/
+test-results/
+coverage/
+e2e/
+_reference/
+**/_reference/
+.git/

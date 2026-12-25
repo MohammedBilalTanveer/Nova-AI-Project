@@ -1,0 +1,553 @@
+{
+ "_note": "Chirag's reply templates in six languages (keys must keep identical {slots} across languages; non-English is unreviewed), part/side words, control labels, language names/status and the glossary (native science words -> English search words; pattern strings).",
+ "language_names": {
+  "en": "English",
+  "hi": "Hindi",
+  "hinglish": "Hinglish",
+  "kn": "Kannada",
+  "ta": "Tamil",
+  "te": "Telugu"
+ },
+ "language_status": {
+  "en": {
+   "input": "unverified",
+   "intent": "supported",
+   "reply": "supported",
+   "content": "supported",
+   "tts": "unverified"
+  },
+  "hi": {
+   "input": "unverified",
+   "intent": "beta",
+   "reply": "beta",
+   "content": "none",
+   "tts": "unverified"
+  },
+  "hinglish": {
+   "input": "unverified",
+   "intent": "beta",
+   "reply": "beta",
+   "content": "none",
+   "tts": "unverified"
+  },
+  "kn": {
+   "input": "unverified",
+   "intent": "beta",
+   "reply": "beta",
+   "content": "none",
+   "tts": "unverified"
+  },
+  "ta": {
+   "input": "unverified",
+   "intent": "beta",
+   "reply": "beta",
+   "content": "none",
+   "tts": "unverified"
+  },
+  "te": {
+   "input": "unverified",
+   "intent": "beta",
+   "reply": "beta",
+   "content": "none",
+   "tts": "unverified"
+  }
+ },
+ "templates": {
+  "open": {
+   "en": "Let's go to {title}.",
+   "hi": "चलिए, {title} चलते हैं।",
+   "hinglish": "Chalo, {title} chalte hain.",
+   "kn": "ಬನ್ನಿ, {title} ನೋಡೋಣ.",
+   "ta": "வாங்க, {title} பார்க்கலாம்.",
+   "te": "రండి, {title} చూద్దాం."
+  },
+  "tour": {
+   "en": "Let's explore {title} together. I'll guide you.",
+   "hi": "चलिए, साथ में {title} घूमते हैं। मैं रास्ता दिखाऊँगा।",
+   "hinglish": "Chalo, saath mein {title} explore karte hain. Main raasta dikhaunga.",
+   "kn": "ಬನ್ನಿ, ಒಟ್ಟಿಗೆ {title} ನೋಡೋಣ. ನಾನು ದಾರಿ ತೋರಿಸುತ್ತೇನೆ.",
+   "ta": "வாங்க, சேர்ந்து {title} சுற்றிப் பார்க்கலாம். நான் வழி காட்டுகிறேன்.",
+   "te": "రండి, కలిసి {title} చూద్దాం. నేను దారి చూపిస్తాను."
+  },
+  "here_tour": {
+   "en": "We're already in {title}. Starting the guided walk.",
+   "hi": "हम {title} में ही हैं। सैर शुरू करते हैं।",
+   "hinglish": "Hum {title} mein hi hain. Guided walk shuru karte hain.",
+   "kn": "ನಾವು ಈಗಾಗಲೇ ಇಲ್ಲಿದ್ದೇವೆ: {title}. ಸುತ್ತಾಟ ಶುರು ಮಾಡೋಣ.",
+   "ta": "நாம் ஏற்கனவே இங்கேதான் இருக்கிறோம்: {title}. சுற்றுப்பயணத்தைத் தொடங்கலாம்.",
+   "te": "మనం ఇప్పటికే ఇక్కడే ఉన్నాం: {title}. పర్యటన మొదలుపెడదాం."
+  },
+  "confirm_topic": {
+   "en": "Did you mean {title}?",
+   "hi": "क्या आपका मतलब {title} है?",
+   "hinglish": "Kya aapka matlab {title} hai?",
+   "kn": "ನೀವು ಹೇಳಿದ್ದು {title} ಅಂತಾನಾ?",
+   "ta": "நீங்கள் சொன்னது {title} தானா?",
+   "te": "మీరు అన్నది {title} గురించేనా?"
+  },
+  "which": {
+   "en": "Which one: {options}?",
+   "hi": "कौन सा: {options}?",
+   "hinglish": "Kaun sa: {options}?",
+   "kn": "ಯಾವುದು: {options}?",
+   "ta": "எது: {options}?",
+   "te": "ఏది: {options}?"
+  },
+  "unavailable": {
+   "en": "{title} isn't built yet.",
+   "hi": "{title} अभी तैयार नहीं है।",
+   "hinglish": "{title} abhi taiyaar nahi hai.",
+   "kn": "{title} ಇನ್ನೂ ಸಿದ್ಧವಾಗಿಲ್ಲ.",
+   "ta": "{title} இன்னும் தயாராகவில்லை.",
+   "te": "{title} ఇంకా సిద్ధం కాలేదు."
+  },
+  "offer": {
+   "en": "Would you like to explore {title}?",
+   "hi": "क्या आप {title} में घूमना चाहेंगे?",
+   "hinglish": "Kya aap {title} explore karna chahenge?",
+   "kn": "{title} ನೋಡಲು ಹೋಗೋಣವೇ?",
+   "ta": "{title} பார்க்கப் போகலாமா?",
+   "te": "{title} చూడటానికి వెళ్దామా?"
+  },
+  "lang": {
+   "en": "Okay, I'll answer in English.",
+   "hi": "ठीक है, अब मैं हिंदी में जवाब दूँगा।",
+   "hinglish": "Theek hai, ab main Hinglish mein jawab dunga.",
+   "kn": "ಸರಿ, ಇನ್ನು ಮುಂದೆ ಕನ್ನಡದಲ್ಲಿ ಉತ್ತರಿಸುತ್ತೇನೆ.",
+   "ta": "சரி, இனி தமிழில் பதில் சொல்கிறேன்.",
+   "te": "సరే, ఇకపై తెలుగులో సమాధానం చెబుతాను."
+  },
+  "follow": {
+   "en": "Follow me to the {label}.",
+   "hi": "मेरे पीछे आइए, {label} की ओर।",
+   "hinglish": "Mere peeche aao, {label} ki taraf.",
+   "kn": "ನನ್ನ ಜೊತೆ ಬನ್ನಿ: {label}.",
+   "ta": "என் பின்னால் வாங்க: {label}.",
+   "te": "నా వెంట రండి: {label}."
+  },
+  "taking": {
+   "en": "Taking you to the {label}.",
+   "hi": "आपको {label} ले चलता हूँ।",
+   "hinglish": "Aapko {label} le chalta hoon.",
+   "kn": "ನಿಮ್ಮನ್ನು ಅಲ್ಲಿಗೆ ಕರೆದೊಯ್ಯುತ್ತೇನೆ: {label}.",
+   "ta": "உங்களை அங்கே அழைத்துச் செல்கிறேன்: {label}.",
+   "te": "మిమ్మల్ని అక్కడికి తీసుకెళ్తాను: {label}."
+  },
+  "no_waypoint": {
+   "en": "I can't find that place here. Try one of: {labels}.",
+   "hi": "वह जगह यहाँ नहीं मिली। इनमें से कोई चुनिए: {labels}।",
+   "hinglish": "Woh jagah yahan nahi mili. Inmein se koi chuno: {labels}.",
+   "kn": "ಆ ಜಾಗ ಇಲ್ಲಿ ಸಿಗಲಿಲ್ಲ. ಇವುಗಳಲ್ಲಿ ಒಂದನ್ನು ಹೇಳಿ: {labels}.",
+   "ta": "அந்த இடம் இங்கே இல்லை. இவற்றில் ஒன்றைச் சொல்லுங்கள்: {labels}.",
+   "te": "ఆ చోటు ఇక్కడ కనిపించలేదు. వీటిలో ఒకటి చెప్పండి: {labels}."
+  },
+  "paused": {
+   "en": "Tour paused. Say \"continue\" when you're ready.",
+   "hi": "सैर रुकी है। तैयार हों तो \"आगे चलो\" बोलिए।",
+   "hinglish": "Tour ruka hai. Ready ho to \"aage chalo\" bolo.",
+   "kn": "ಸುತ್ತಾಟ ನಿಂತಿದೆ. ಸಿದ್ಧವಾದಾಗ \"ಮುಂದುವರಿಸಿ\" ಎನ್ನಿ.",
+   "ta": "பயணம் நிறுத்தி வைக்கப்பட்டது. தயாரானதும் \"தொடரவும்\" என்று சொல்லுங்கள்.",
+   "te": "పర్యటన ఆగింది. సిద్ధమైనప్పుడు \"కొనసాగించు\" అనండి."
+  },
+  "free": {
+   "en": "Explore on your own. Ask me anything, or say \"continue the tour\".",
+   "hi": "खुद घूमिए। कुछ भी पूछिए, या \"आगे चलो\" बोलिए।",
+   "hinglish": "Khud ghoomo. Kuch bhi poochho, ya \"aage chalo\" bolo.",
+   "kn": "ನೀವೇ ಸುತ್ತಾಡಿ ನೋಡಿ. ಏನು ಬೇಕಾದರೂ ಕೇಳಿ, ಅಥವಾ \"ಮುಂದುವರಿಸಿ\" ಎನ್ನಿ.",
+   "ta": "நீங்களே சுற்றிப் பாருங்கள். எதுவும் கேட்கலாம், அல்லது \"தொடரவும்\" என்று சொல்லுங்கள்.",
+   "te": "మీరే తిరిగి చూడండి. ఏదైనా అడగండి, లేదా \"కొనసాగించు\" అనండి."
+  },
+  "no_tour": {
+   "en": "There's no guided tour here yet. Ask me about anything you see.",
+   "hi": "यहाँ अभी कोई गाइडेड सैर नहीं है। जो दिखे उसके बारे में पूछिए।",
+   "hinglish": "Yahan abhi koi guided tour nahi hai. Jo dikhe uske baare mein poochho.",
+   "kn": "ಇಲ್ಲಿ ಸದ್ಯಕ್ಕೆ ಮಾರ್ಗದರ್ಶಿ ಸುತ್ತಾಟ ಇಲ್ಲ. ಕಾಣುವುದರ ಬಗ್ಗೆ ಕೇಳಿ.",
+   "ta": "இங்கே இன்னும் வழிகாட்டிப் பயணம் இல்லை. நீங்கள் பார்ப்பதைப் பற்றிக் கேளுங்கள்.",
+   "te": "ఇక్కడ ఇంకా గైడెడ్ టూర్ లేదు. కనిపించే దేని గురించైనా అడగండి."
+  },
+  "tour_not_running": {
+   "en": "No tour is running. Say \"start the tour\" if you'd like one.",
+   "hi": "अभी कोई सैर नहीं चल रही। चाहें तो \"टूर शुरू करो\" बोलिए।",
+   "hinglish": "Abhi koi tour nahi chal raha. Chaho to \"tour shuru karo\" bolo.",
+   "kn": "ಈಗ ಯಾವ ಸುತ್ತಾಟವೂ ನಡೆಯುತ್ತಿಲ್ಲ. ಬೇಕಿದ್ದರೆ \"ಟೂರ್ ಶುರು ಮಾಡಿ\" ಎನ್ನಿ.",
+   "ta": "இப்போது பயணம் எதுவும் நடக்கவில்லை. வேண்டுமென்றால் \"டூரைத் தொடங்கு\" என்று சொல்லுங்கள்.",
+   "te": "ఇప్పుడు పర్యటన ఏదీ జరగడం లేదు. కావాలంటే \"టూర్ మొదలుపెట్టు\" అనండి."
+  },
+  "control_confirm": {
+   "en": "{label}? This clears what you have done so far. Say yes to continue.",
+   "hi": "{label}? इससे अब तक का काम मिट जाएगा। आगे बढ़ने के लिए हाँ बोलिए।",
+   "hinglish": "{label}? Isse ab tak ka kaam mit jayega. Aage badhne ke liye haan bolo.",
+   "kn": "{label}? ಇದುವರೆಗೆ ಮಾಡಿದ್ದು ಅಳಿಸಿಹೋಗುತ್ತದೆ. ಮುಂದುವರಿಯಲು ಹೌದು ಎನ್ನಿ.",
+   "ta": "{label}? இதுவரை செய்தது அழிந்துவிடும். தொடர ஆம் என்று சொல்லுங்கள்.",
+   "te": "{label}? ఇప్పటివరకు చేసినది పోతుంది. కొనసాగడానికి అవును అనండి."
+  },
+  "confirm_action": {
+   "en": "Did you want this: {what}? Say yes or no.",
+   "hi": "क्या आप यह चाहते हैं: {what}? हाँ या नहीं बोलिए।",
+   "hinglish": "Kya aap yeh chahte hain: {what}? Haan ya nahi bolo.",
+   "kn": "ನಿಮಗೆ ಬೇಕಿರುವುದು ಇದೇನಾ: {what}? ಹೌದು ಅಥವಾ ಬೇಡ ಎನ್ನಿ.",
+   "ta": "இதைத்தான் கேட்டீர்களா: {what}? ஆம் அல்லது வேண்டாம் என்று சொல்லுங்கள்.",
+   "te": "మీకు కావలసింది ఇదేనా: {what}? అవును లేదా వద్దు అనండి."
+  },
+  "no_control": {
+   "en": "I can't do that here.",
+   "hi": "यह यहाँ नहीं हो सकता।",
+   "hinglish": "Yeh yahan nahi ho sakta.",
+   "kn": "ಅದನ್ನು ಇಲ್ಲಿ ಮಾಡಲು ಆಗುವುದಿಲ್ಲ.",
+   "ta": "அதை இங்கே செய்ய முடியாது.",
+   "te": "అది ఇక్కడ చేయలేను."
+  },
+  "other_world": {
+   "en": "I can't do that here. It belongs to {title}.",
+   "hi": "यह यहाँ नहीं हो सकता। यह {title} में होता है।",
+   "hinglish": "Yeh yahan nahi ho sakta. Yeh {title} mein hota hai.",
+   "kn": "ಅದನ್ನು ಇಲ್ಲಿ ಮಾಡಲು ಆಗುವುದಿಲ್ಲ. ಅದು ಇರುವುದು: {title}.",
+   "ta": "அதை இங்கே செய்ய முடியாது. அது இருக்கும் இடம்: {title}.",
+   "te": "అది ఇక్కడ చేయలేను. అది ఉండేది: {title}."
+  },
+  "not_done": {
+   "en": "Okay, I won't do that.",
+   "hi": "ठीक है, मैं यह नहीं करूँगा।",
+   "hinglish": "Theek hai, main yeh nahi karunga.",
+   "kn": "ಸರಿ, ಅದನ್ನು ಮಾಡುವುದಿಲ್ಲ.",
+   "ta": "சரி, அதைச் செய்ய மாட்டேன்.",
+   "te": "సరే, అది చేయను."
+  },
+  "cancelled": {
+   "en": "Okay, cancelled.",
+   "hi": "ठीक है, रद्द कर दिया।",
+   "hinglish": "Theek hai, cancel kar diya.",
+   "kn": "ಸರಿ, ರದ್ದು ಮಾಡಿದೆ.",
+   "ta": "சரி, ரத்து செய்துவிட்டேன்.",
+   "te": "సరే, రద్దు చేశాను."
+  },
+  "hint": {
+   "en": "Here's your next step: {objective}",
+   "hi": "अगला कदम: {objective}",
+   "hinglish": "Agla step: {objective}",
+   "kn": "ಮುಂದಿನ ಹೆಜ್ಜೆ: {objective}",
+   "ta": "அடுத்த படி: {objective}",
+   "te": "తర్వాతి అడుగు: {objective}"
+  },
+  "hint_none": {
+   "en": "Look around and walk up to something interesting, then press E or tap it to inspect it.",
+   "hi": "आसपास देखिए, किसी चीज़ के पास जाइए और उसे देखने के लिए E दबाइए या टैप कीजिए।",
+   "hinglish": "Aas-paas dekho, kisi cheez ke paas jao aur use dekhne ke liye E dabao ya tap karo.",
+   "kn": "ಸುತ್ತ ನೋಡಿ, ಯಾವುದಾದರೂ ವಸ್ತುವಿನ ಹತ್ತಿರ ಹೋಗಿ, E ಒತ್ತಿ ಅಥವಾ ಅದನ್ನು ಮುಟ್ಟಿ ನೋಡಿ.",
+   "ta": "சுற்றிப் பாருங்கள், ஒரு பொருளின் அருகே சென்று E அழுத்துங்கள் அல்லது அதைத் தொடுங்கள்.",
+   "te": "చుట్టూ చూడండి, ఏదైనా వస్తువు దగ్గరకు వెళ్లి E నొక్కండి లేదా దాన్ని తాకండి."
+  },
+  "inspect_none": {
+   "en": "Walk up to an object and press E (or tap it) to inspect it, then ask me about it.",
+   "hi": "किसी चीज़ के पास जाकर E दबाइए (या टैप कीजिए), फिर मुझसे पूछिए।",
+   "hinglish": "Kisi cheez ke paas jaakar E dabao (ya tap karo), phir mujhse poochho.",
+   "kn": "ಒಂದು ವಸ್ತುವಿನ ಹತ್ತಿರ ಹೋಗಿ E ಒತ್ತಿ (ಅಥವಾ ಮುಟ್ಟಿ), ನಂತರ ನನ್ನನ್ನು ಕೇಳಿ.",
+   "ta": "ஒரு பொருளின் அருகே சென்று E அழுத்துங்கள் (அல்லது தொடுங்கள்), பிறகு என்னிடம் கேளுங்கள்.",
+   "te": "ఒక వస్తువు దగ్గరకు వెళ్లి E నొక్కండి (లేదా తాకండి), తర్వాత నన్ను అడగండి."
+  },
+  "decline": {
+   "en": "No problem. Ask me anything, or keep exploring.",
+   "hi": "कोई बात नहीं। कुछ भी पूछिए, या घूमते रहिए।",
+   "hinglish": "Koi baat nahi. Kuch bhi poochho, ya ghoomte raho.",
+   "kn": "ಪರವಾಗಿಲ್ಲ. ಏನು ಬೇಕಾದರೂ ಕೇಳಿ, ಅಥವಾ ಸುತ್ತಾಡುತ್ತಿರಿ.",
+   "ta": "பரவாயில்லை. எதுவும் கேளுங்கள், அல்லது சுற்றிப் பாருங்கள்.",
+   "te": "పర్వాలేదు. ఏదైనా అడగండి, లేదా చూస్తూ ఉండండి."
+  },
+  "yes_nothing": {
+   "en": "Okay.",
+   "hi": "ठीक है।",
+   "hinglish": "Theek hai.",
+   "kn": "ಸರಿ.",
+   "ta": "சரி.",
+   "te": "సరే."
+  },
+  "repeat_please": {
+   "en": "Sorry, I didn't hear that clearly. Please say it again.",
+   "hi": "माफ़ कीजिए, साफ़ सुनाई नहीं दिया। एक बार फिर बोलिए।",
+   "hinglish": "Sorry, saaf sunai nahi diya. Ek baar phir bolo.",
+   "kn": "ಕ್ಷಮಿಸಿ, ಸರಿಯಾಗಿ ಕೇಳಿಸಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೊಮ್ಮೆ ಹೇಳಿ.",
+   "ta": "மன்னிக்கவும், தெளிவாகக் கேட்கவில்லை. மீண்டும் ஒருமுறை சொல்லுங்கள்.",
+   "te": "క్షమించండి, సరిగా వినిపించలేదు. దయచేసి మళ్లీ చెప్పండి."
+  },
+  "unclear": {
+   "en": "Sorry, I didn't catch that. You can ask a question, or say \"I want to learn about Mohenjo-daro\".",
+   "hi": "माफ़ कीजिए, समझ नहीं आया। कोई सवाल पूछिए, या बोलिए \"मुझे मोहनजोदड़ो के बारे में सीखना है\"।",
+   "hinglish": "Sorry, samajh nahi aaya. Koi sawaal poochho, ya bolo \"mujhe Mohenjo-daro ke baare mein seekhna hai\".",
+   "kn": "ಕ್ಷಮಿಸಿ, ಅರ್ಥವಾಗಲಿಲ್ಲ. ಪ್ರಶ್ನೆ ಕೇಳಿ, ಅಥವಾ \"ನನಗೆ ಮೊಹೆಂಜೊದಾರೊ ಬಗ್ಗೆ ಕಲಿಯಬೇಕು\" ಎನ್ನಿ.",
+   "ta": "மன்னிக்கவும், புரியவில்லை. கேள்வி கேளுங்கள், அல்லது \"எனக்கு மொஹெஞ்சதாரோ பற்றிக் கற்றுக்கொள்ள வேண்டும்\" என்று சொல்லுங்கள்.",
+   "te": "క్షమించండి, అర్థం కాలేదు. ప్రశ్న అడగండి, లేదా \"నాకు మొహెంజోదారో గురించి నేర్చుకోవాలి\" అనండి."
+  },
+  "offline_qa": {
+   "en": "I don't have a checked answer to that in my lessons, and the AI answer service isn't switched on here, so I won't guess.",
+   "hi": "इसका जाँचा हुआ जवाब मेरे पाठों में नहीं है, और यहाँ AI सेवा चालू नहीं है, इसलिए मैं अंदाज़ा नहीं लगाऊँगा।",
+   "hinglish": "Iska check kiya hua jawab mere lessons mein nahi hai, aur yahan AI service chalu nahi hai, isliye main andaza nahi lagaunga.",
+   "kn": "ಇದಕ್ಕೆ ಪರಿಶೀಲಿಸಿದ ಉತ್ತರ ನನ್ನ ಪಾಠಗಳಲ್ಲಿ ಇಲ್ಲ, AI ಸೇವೆಯೂ ಇಲ್ಲಿ ಚಾಲೂ ಇಲ್ಲ. ಹಾಗಾಗಿ ಊಹಿಸಿ ಹೇಳುವುದಿಲ್ಲ.",
+   "ta": "இதற்குச் சரிபார்க்கப்பட்ட பதில் என் பாடங்களில் இல்லை, AI சேவையும் இங்கே இயங்கவில்லை. அதனால் ஊகிக்க மாட்டேன்.",
+   "te": "దీనికి సరిచూసిన సమాధానం నా పాఠాల్లో లేదు, AI సేవ కూడా ఇక్కడ ఆన్‌లో లేదు. అందుకే ఊహించి చెప్పను."
+  },
+  "hello": {
+   "en": "Hi! I'm Chirag. Ask me a question, or tell me what you'd like to explore, like \"take me inside the Great Pyramid\".",
+   "hi": "नमस्ते! मैं चिराग हूँ। कोई सवाल पूछिए, या बताइए कि आप क्या देखना चाहते हैं।",
+   "hinglish": "Hi! Main Chirag hoon. Koi sawaal poochho, ya batao kya explore karna hai.",
+   "kn": "ನಮಸ್ಕಾರ! ನಾನು ಚಿರಾಗ್. ಪ್ರಶ್ನೆ ಕೇಳಿ, ಅಥವಾ ಏನು ನೋಡಬೇಕು ಎಂದು ಹೇಳಿ.",
+   "ta": "வணக்கம்! நான் சிராக். கேள்வி கேளுங்கள், அல்லது எதைப் பார்க்க வேண்டும் என்று சொல்லுங்கள்.",
+   "te": "నమస్కారం! నేను చిరాగ్. ప్రశ్న అడగండి, లేదా ఏం చూడాలనుకుంటున్నారో చెప్పండి."
+  },
+  "find_out": {
+   "en": "I don't have a checked explanation of that offline, but you can find out for yourself. {summary}",
+   "hi": "इसकी जाँची हुई व्याख्या अभी मेरे पास नहीं है, पर आप खुद पता लगा सकते हैं। {summary}",
+   "hinglish": "Iski check ki hui explanation abhi mere paas nahi hai, par aap khud pata laga sakte hain. {summary}",
+   "kn": "ಇದಕ್ಕೆ ಪರಿಶೀಲಿಸಿದ ವಿವರಣೆ ಸದ್ಯ ನನ್ನ ಬಳಿ ಇಲ್ಲ, ಆದರೆ ನೀವೇ ಕಂಡುಹಿಡಿಯಬಹುದು. {summary}",
+   "ta": "இதற்குச் சரிபார்க்கப்பட்ட விளக்கம் இப்போது என்னிடம் இல்லை, ஆனால் நீங்களே கண்டுபிடிக்கலாம். {summary}",
+   "te": "దీనికి సరిచూసిన వివరణ ప్రస్తుతం నా దగ్గర లేదు, కానీ మీరే కనుక్కోవచ్చు. {summary}"
+  },
+  "lesson_lead": {
+   "en": "From my lessons: ",
+   "hi": "मेरे पाठ के अनुसार (पूरा पाठ अभी अंग्रेज़ी में है): ",
+   "hinglish": "Mere lesson ke hisaab se (detail abhi English mein hai): ",
+   "kn": "ನನ್ನ ಪಾಠದ ಪ್ರಕಾರ (ವಿವರವಾದ ಪಾಠ ಸದ್ಯ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿದೆ): ",
+   "ta": "என் பாடத்தின்படி (விரிவான பாடம் இப்போது ஆங்கிலத்தில்தான் உள்ளது): ",
+   "te": "నా పాఠం ప్రకారం (వివరమైన పాఠం ప్రస్తుతం ఇంగ్లీషులోనే ఉంది): "
+  },
+  "unsafe": {
+   "en": "Let's keep to learning. Ask me about science, history or geography.",
+   "hi": "चलिए पढ़ाई की बात करते हैं। विज्ञान, इतिहास या भूगोल के बारे में पूछिए।",
+   "hinglish": "Chalo padhai ki baat karte hain. Science, history ya geography ke baare mein poochho.",
+   "kn": "ಕಲಿಕೆಯ ಬಗ್ಗೆ ಮಾತನಾಡೋಣ. ವಿಜ್ಞಾನ, ಇತಿಹಾಸ ಅಥವಾ ಭೂಗೋಳದ ಬಗ್ಗೆ ಕೇಳಿ.",
+   "ta": "கற்றலைப் பற்றிப் பேசலாம். அறிவியல், வரலாறு அல்லது புவியியல் பற்றிக் கேளுங்கள்.",
+   "te": "చదువు గురించి మాట్లాడుకుందాం. సైన్స్, చరిత్ర లేదా భూగోళం గురించి అడగండి."
+  },
+  "missing_from": {
+   "en": "Which terminal should the wire start from? Say a part and its end, like \"battery positive\" or \"left end of the switch\".",
+   "hi": "तार कहाँ से शुरू हो? हिस्सा और उसका सिरा बताइए, जैसे \"बैटरी का प्लस\" या \"स्विच का बायाँ सिरा\"।",
+   "hinglish": "Wire kahan se shuru ho? Part aur uska sira batao, jaise \"battery ka plus\" ya \"switch ka left\".",
+   "kn": "ತಂತಿ ಎಲ್ಲಿಂದ ಶುರುವಾಗಬೇಕು? ಭಾಗ ಮತ್ತು ತುದಿ ಹೇಳಿ, ಉದಾಹರಣೆಗೆ \"ಬ್ಯಾಟರಿಯ ಪ್ಲಸ್\" ಅಥವಾ \"ಸ್ವಿಚ್‌ನ ಎಡ ತುದಿ\".",
+   "ta": "கம்பி எங்கிருந்து தொடங்க வேண்டும்? பாகத்தையும் முனையையும் சொல்லுங்கள், உதாரணமாக \"பேட்டரியின் பிளஸ்\" அல்லது \"சுவிட்சின் இடது முனை\".",
+   "te": "తీగ ఎక్కడ మొదలవ్వాలి? భాగం, దాని కొన చెప్పండి, ఉదాహరణకు \"బ్యాటరీ ప్లస్\" లేదా \"స్విచ్ ఎడమ కొన\"."
+  },
+  "missing_to": {
+   "en": "And where should the other end go?",
+   "hi": "और दूसरा सिरा कहाँ जोड़ना है?",
+   "hinglish": "Aur doosra sira kahan jodna hai?",
+   "kn": "ಇನ್ನೊಂದು ತುದಿ ಎಲ್ಲಿಗೆ ಸೇರಬೇಕು?",
+   "ta": "மறு முனையை எங்கே இணைக்க வேண்டும்?",
+   "te": "రెండో కొన ఎక్కడ కలపాలి?"
+  },
+  "which_end": {
+   "en": "Which end of the {part}: {a} or {b}?",
+   "hi": "{part} का कौन सा सिरा: {a} या {b}?",
+   "hinglish": "{part} ka kaun sa sira: {a} ya {b}?",
+   "kn": "{part}: ಯಾವ ತುದಿ, {a} ಅಥವಾ {b}?",
+   "ta": "{part}: எந்த முனை, {a} அல்லது {b}?",
+   "te": "{part}: ఏ కొన, {a} లేదా {b}?"
+  },
+  "same_terminal": {
+   "en": "A wire needs two different terminals. Where should the other end go?",
+   "hi": "तार को दो अलग सिरे चाहिए। दूसरा सिरा कहाँ जोड़ना है?",
+   "hinglish": "Wire ko do alag sire chahiye. Doosra sira kahan jodna hai?",
+   "kn": "ತಂತಿಗೆ ಎರಡು ಬೇರೆ ತುದಿಗಳು ಬೇಕು. ಇನ್ನೊಂದು ತುದಿ ಎಲ್ಲಿಗೆ?",
+   "ta": "கம்பிக்கு இரண்டு வெவ்வேறு முனைகள் தேவை. மறு முனை எங்கே?",
+   "te": "తీగకు రెండు వేర్వేరు కొనలు కావాలి. రెండో కొన ఎక్కడ?"
+  },
+  "unknown_terminal": {
+   "en": "I don't know that terminal. The parts here are the battery, the switch and the bulb.",
+   "hi": "यह सिरा मुझे नहीं मिला। यहाँ बैटरी, स्विच और बल्ब हैं।",
+   "hinglish": "Yeh terminal mujhe nahi mila. Yahan battery, switch aur bulb hain.",
+   "kn": "ಆ ತುದಿ ನನಗೆ ಸಿಗಲಿಲ್ಲ. ಇಲ್ಲಿರುವುದು ಬ್ಯಾಟರಿ, ಸ್ವಿಚ್ ಮತ್ತು ಬಲ್ಬ್.",
+   "ta": "அந்த முனை எனக்குத் தெரியவில்லை. இங்கே பேட்டரி, சுவிட்ச், பல்ப் உள்ளன.",
+   "te": "ఆ కొన నాకు దొరకలేదు. ఇక్కడ బ్యాటరీ, స్విచ్, బల్బు ఉన్నాయి."
+  },
+  "missing_number": {
+   "en": "What value should I set for {label}? Choose from {low} to {high} {unit}.",
+   "hi": "{label} कितना रखूँ? {low} से {high} {unit} के बीच बताइए।",
+   "hinglish": "{label} kitna rakhun? {low} se {high} {unit} ke beech batao.",
+   "kn": "{label} ಎಷ್ಟಿರಬೇಕು? {low} ರಿಂದ {high} {unit} ಒಳಗೆ ಹೇಳಿ.",
+   "ta": "{label} எவ்வளவு வேண்டும்? {low} முதல் {high} {unit} வரை சொல்லுங்கள்.",
+   "te": "{label} ఎంత ఉండాలి? {low} నుంచి {high} {unit} మధ్య చెప్పండి."
+  },
+  "out_of_range": {
+   "en": "I can't set {label} to {value}. It goes from {low} to {high} {unit}. Which value would you like?",
+   "hi": "{label} को {value} नहीं कर सकता। यह {low} से {high} {unit} तक होता है। कितना रखूँ?",
+   "hinglish": "{label} ko {value} nahi kar sakta. Yeh {low} se {high} {unit} tak hota hai. Kitna rakhun?",
+   "kn": "{label} {value} ಮಾಡಲು ಆಗುವುದಿಲ್ಲ. ಅದು {low} ರಿಂದ {high} {unit} ವರೆಗೆ ಮಾತ್ರ. ಎಷ್ಟಿರಲಿ?",
+   "ta": "{label} {value} ஆக வைக்க முடியாது. {low} முதல் {high} {unit} வரை மட்டுமே. எவ்வளவு வேண்டும்?",
+   "te": "{label} {value}కి మార్చలేను. ఇది {low} నుంచి {high} {unit} వరకే. ఎంత ఉండాలి?"
+  },
+  "missing_choice": {
+   "en": "{label}: which one, {choices}?",
+   "hi": "{label}: कौन सा, {choices}?",
+   "hinglish": "{label}: kaun sa, {choices}?",
+   "kn": "{label}: ಯಾವುದು, {choices}?",
+   "ta": "{label}: எது, {choices}?",
+   "te": "{label}: ఏది, {choices}?"
+  },
+  "quiz_start": {
+   "en": "Let's try a short quiz on {title}.",
+   "hi": "चलिए, {title} पर एक छोटी क्विज़ करते हैं।",
+   "hinglish": "Chalo, {title} par ek chhota quiz karte hain.",
+   "kn": "ಬನ್ನಿ, ಒಂದು ಚಿಕ್ಕ ರಸಪ್ರಶ್ನೆ ಮಾಡೋಣ: {title}.",
+   "ta": "வாங்க, ஒரு சின்ன வினாடி வினா: {title}.",
+   "te": "రండి, ఒక చిన్న క్విజ్ చేద్దాం: {title}."
+  },
+  "quiz_topic": {
+   "en": "What should the quiz be about?",
+   "hi": "क्विज़ किस विषय पर हो?",
+   "hinglish": "Quiz kis topic par ho?",
+   "kn": "ರಸಪ್ರಶ್ನೆ ಯಾವ ವಿಷಯದ ಬಗ್ಗೆ ಬೇಕು?",
+   "ta": "வினாடி வினா எதைப் பற்றி வேண்டும்?",
+   "te": "క్విజ్ దేని గురించి కావాలి?"
+  },
+  "quiz_which": {
+   "en": "Which option do you choose? Say a letter: {letters}.",
+   "hi": "आप कौन सा विकल्प चुनते हैं? अक्षर बोलिए: {letters}।",
+   "hinglish": "Aap kaun sa option chunte hain? Letter bolo: {letters}.",
+   "kn": "ಯಾವ ಆಯ್ಕೆ? ಅಕ್ಷರ ಹೇಳಿ: {letters}.",
+   "ta": "எந்த விருப்பம்? எழுத்தைச் சொல்லுங்கள்: {letters}.",
+   "te": "ఏ ఎంపిక? అక్షరం చెప్పండి: {letters}."
+  },
+  "quiz_confirm": {
+   "en": "Is {letter} your answer? Say yes or no.",
+   "hi": "क्या {letter} आपका जवाब है? हाँ या नहीं बोलिए।",
+   "hinglish": "Kya {letter} aapka jawab hai? Haan ya nahi bolo.",
+   "kn": "{letter} ನಿಮ್ಮ ಉತ್ತರವೇ? ಹೌದು ಅಥವಾ ಇಲ್ಲ ಎನ್ನಿ.",
+   "ta": "{letter} உங்கள் பதிலா? ஆம் அல்லது இல்லை என்று சொல்லுங்கள்.",
+   "te": "{letter} మీ సమాధానమా? అవును లేదా కాదు అనండి."
+  },
+  "quiz_none": {
+   "en": "There's no quiz open. Say \"quiz me\" to start one.",
+   "hi": "अभी कोई क्विज़ नहीं चल रही। शुरू करने के लिए \"क्विज़ शुरू करो\" बोलिए।",
+   "hinglish": "Abhi koi quiz nahi chal raha. Shuru karne ke liye \"quiz shuru karo\" bolo.",
+   "kn": "ಈಗ ಯಾವ ರಸಪ್ರಶ್ನೆಯೂ ನಡೆಯುತ್ತಿಲ್ಲ. ಶುರು ಮಾಡಲು \"ಕ್ವಿಜ್ ಶುರು ಮಾಡಿ\" ಎನ್ನಿ.",
+   "ta": "இப்போது வினாடி வினா எதுவும் இல்லை. தொடங்க \"க்விஸ் தொடங்கு\" என்று சொல்லுங்கள்.",
+   "te": "ఇప్పుడు క్విజ్ ఏదీ లేదు. మొదలుపెట్టడానికి \"క్విజ్ మొదలుపెట్టు\" అనండి."
+  }
+ },
+ "part": {
+  "battery": {
+   "en": "battery",
+   "hi": "बैटरी",
+   "hinglish": "battery",
+   "kn": "ಬ್ಯಾಟರಿ",
+   "ta": "பேட்டரி",
+   "te": "బ్యాటరీ"
+  },
+  "bulb": {
+   "en": "bulb",
+   "hi": "बल्ब",
+   "hinglish": "bulb",
+   "kn": "ಬಲ್ಬ್",
+   "ta": "பல்ப்",
+   "te": "బల్బు"
+  },
+  "switch": {
+   "en": "switch",
+   "hi": "स्विच",
+   "hinglish": "switch",
+   "kn": "ಸ್ವಿಚ್",
+   "ta": "சுவிட்ச்",
+   "te": "స్విచ్"
+  }
+ },
+ "side": {
+  "pos": {
+   "en": "positive",
+   "hi": "प्लस",
+   "hinglish": "plus",
+   "kn": "ಪ್ಲಸ್",
+   "ta": "பிளஸ்",
+   "te": "ప్లస్"
+  },
+  "neg": {
+   "en": "negative",
+   "hi": "माइनस",
+   "hinglish": "minus",
+   "kn": "ಮೈನಸ್",
+   "ta": "மைனஸ்",
+   "te": "మైనస్"
+  },
+  "a": {
+   "en": "left",
+   "hi": "बायाँ",
+   "hinglish": "left",
+   "kn": "ಎಡ",
+   "ta": "இடது",
+   "te": "ఎడమ"
+  },
+  "b": {
+   "en": "right",
+   "hi": "दायाँ",
+   "hinglish": "right",
+   "kn": "ಬಲ",
+   "ta": "வலது",
+   "te": "కుడి"
+  }
+ },
+ "control_labels": {
+  "lab.reset": {
+   "en": "Reset the experiment",
+   "hi": "प्रयोग फिर से शुरू करूँ",
+   "hinglish": "Experiment reset karun",
+   "kn": "ಪ್ರಯೋಗವನ್ನು ಮೊದಲಿಂದ ಶುರು ಮಾಡಲೇ",
+   "ta": "சோதனையை மீண்டும் தொடங்கட்டுமா",
+   "te": "ప్రయోగాన్ని మళ్లీ మొదలుపెట్టనా"
+  }
+ },
+ "glossary": [
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])కిరణజన్య\\ సంయోగక్రియ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])प्रकाश\\ संश्लेषण(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])photosynthesis(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ஒளிச்சேர்க்கை",
+   "photosynthesis chloroplast"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಕ್ಲೋರೋಪ್ಲಾಸ್ಟ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])குளோரோபிளாஸ்ட|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])క్లోరోప్లాస్ట|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])क्लोरोप्लास्ट(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])பசுங்கணிகம|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])హరితరేణువు|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಹರಿದ್ರೇಣು|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])हरित\\ लवक(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])",
+   "chloroplast"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])డెల్టా|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])டெல்டா|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])కழిముఖ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಡೆಲ್ಟಾ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])डेल्टा(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಮುಖಜ",
+   "delta"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])வடிகால|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])नालियां(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])మురుగు|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಚರಂಡಿ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])కాలువ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])naali(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])nali(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])नाली(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])",
+   "drain covered"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])विशाल\\ स्नानागार(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])பெரும்\\ குளியல|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])महान\\ स्नानागार(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಮಹಾ\\ ಸ್ನಾನಗೃಹ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])గొప్ప\\ స్నాన",
+   "great bath"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])అశోక|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಅಶೋಕ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])अशोक(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])அசோக",
+   "ashoka"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])तोरण(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])தோரண|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ತೋರಣ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])తోరణ",
+   "gateways"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])நீர்த்தேக்க|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])జలాశయ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಜಲಾಶಯ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])जलाशय(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])",
+   "reservoirs"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಪ್ರವಾಹ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])வெள்ள|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])baadh(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])వరద|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])बाढ(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])",
+   "flood"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])वर्षा\\ छाया(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])மழை\\ மறைவு|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಮಳೆ\\ ನೆರಳು|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])వర్షచ్ఛాయ",
+   "rain shadow"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])లోలకం|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ஊசல்|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])लोलक(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಲೋಲಕ",
+   "pendulum"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ஸ்பிங்க்ஸ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])స్ఫింక్స|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಸ್ಫಿಂಕ್ಸ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])स्फिंक्स(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])",
+   "sphinx"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])முத்திரை|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಮುದ್ರೆ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])मुहरें(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ముద్ర|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])मुहर(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])",
+   "seals"
+  ],
+  [
+   "(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])எழுத்து\\ முறை|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])లిపి|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])ಲಿಪಿ|(?<![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])लिपि(?![\\wऀ-ॿ஀-௿ఀ-౿ಀ-೿])",
+   "script"
+  ]
+ ]
+}
