@@ -1,0 +1,4 @@
+# This computer also has an older Compose project named seekhscape.
+# Keep this checkout's containers and SQLite volume separate.
+name: seekhscape-desktop
+services: {}

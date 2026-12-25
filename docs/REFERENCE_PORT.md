@@ -3,6 +3,8 @@
 | Module | Decision | Rationale |
 |---|---|---|
 | `services` | replace from reference | Reference has the complete intent, conversation, language, guide, quiz, tutor, speech, circuit and mission implementation. Keep current `workshop_missions.py` because the current focused solver tests target it. |
+
+
 | `services/providers` | merge | Keep the current provider adapter modules where names already match; add the reference provider implementations and compatibility exports. |
 | `api` | replace from reference | Current API route surface is incomplete; reference includes routes, quiz and speech endpoints. |
 | `schemas` | replace from reference | Reference schema module is part of its tested API contract. |
@@ -10,6 +12,15 @@
 | `content` | keep ours | User confirms content data is identical; current loader/catalog are present and used by current modules. |
 | `db` | keep ours | Current database/models exist and the unavailable-storage test exercises current behavior. |
 | `tests` | merge | Add reference backend suite; preserve current health, corpus, storage, workshop solver and conversation engine tests and corpus fixtures. |
+
+## Phase J deployment files
+
+Copied from the read-only reference files byte-for-byte unless listed below. The only post-copy edits were appended exclusions in the two `.dockerignore` files:
+
+- `backend/.dockerignore` lines 8–10: added `node_modules/`, `_reference/`, and `**/_reference/` to satisfy the required exclusions; the copied reference file did not contain them.
+- `frontend/.dockerignore` lines 12–14: added `.venv/`, `_reference/`, and `**/_reference/` to satisfy the required exclusions; the copied reference file did not contain them.
+
+No copied path, file, or service was changed for project compatibility.
 
 ## Backend modules with no active application imports
 
