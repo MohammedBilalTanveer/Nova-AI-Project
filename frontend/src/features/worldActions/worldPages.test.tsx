@@ -55,7 +55,7 @@ function everyValue(id: string) {
 const open = (page: JSX.Element, url: string) => {
   window.history.replaceState(null, "", url);
   return render(
-    <MemoryRouter initialEntries={[url]} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <MemoryRouter initialEntries={[url]}>
       {page}
     </MemoryRouter>,
   );

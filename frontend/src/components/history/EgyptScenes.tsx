@@ -1,5 +1,6 @@
 /** Procedural, clearly simplified reconstructions for the Ancient Egypt module. No external assets. */
 import { Html, OrbitControls } from "@react-three/drei";
+import { Check } from "lucide-react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { Suspense, useEffect, useMemo, useRef, type ReactNode } from "react";
 import * as THREE from "three";
@@ -88,7 +89,7 @@ export function Hotspot({ position, label, active, visited, onClick, size = 1 }:
           onClick={onClick}
           className={`whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-semibold shadow ${active ? "bg-amber-500 text-white" : "bg-white/90 text-slate-800"}`}
         >
-          {visited ? "✓ " : ""}
+          {visited ? <Check size={12} aria-hidden className="mr-1 inline-block" /> : null}
           {label}
         </button>
       </Html>

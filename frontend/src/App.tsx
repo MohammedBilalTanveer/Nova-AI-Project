@@ -2,7 +2,8 @@
  * The science laboratory: a walkable room with the electricity bench (deterministic circuit engine, three missions)
  * and the Physics, Chemistry and Biology stations. Electricity keeps its own store and tutor; stations are guide missions.
  */
-import { Crosshair, Flag, RotateCcw } from "lucide-react";
+import { Check, Crosshair, Flag, RotateCcw } from "lucide-react";
+import { tokens } from "./tokens";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { companionLine, ElectricityFeedback } from "./components/feedback/CompanionPanel";
@@ -137,7 +138,7 @@ function CellPanel({ current, onPick, visited }: { current: string; onPick: (id:
       <div className="mt-1 flex flex-wrap gap-1">
         {CELL_PARTS.map((p) => (
           <button key={p.id} className={p.id === current ? "btn-primary px-2 py-1 text-xs" : "btn-secondary px-2 py-1 text-xs"} onClick={() => onPick(p.id)}>
-            {visited.has(p.id) ? "✓ " : ""}
+            {visited.has(p.id) ? <Check size={12} aria-hidden className="mr-1 inline-block" /> : null}
             {p.label}
           </button>
         ))}
@@ -406,7 +407,7 @@ export default function App() {
         }
         scene={
           webgl ? (
-            <ExplorationCanvas def={LAB} interactables={interactables} fallback={fallback} background="#dfe7ee" far={60} near={0.04} fov={66} objective={objective?.pos ?? null} beaconHeight={1.6} exposure={1}>
+            <ExplorationCanvas def={LAB} interactables={interactables} fallback={fallback} background={tokens.colors.labCanvas} far={60} near={0.04} fov={66} objective={objective?.pos ?? null} beaconHeight={1.6} exposure={1}>
               <LabScene />
             </ExplorationCanvas>
           ) : (

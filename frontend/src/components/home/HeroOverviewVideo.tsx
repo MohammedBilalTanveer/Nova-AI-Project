@@ -25,6 +25,21 @@ export function HeroOverviewVideo() {
   const [onRequest] = useState(smallScreen);
   const [failed, setFailed] = useState(false);
   const [playing, setPlaying] = useState(false);
+  const [isInView, setIsInView] = useState(false);
+
+  useEffect(() => {
+    const node = ref.current;
+    if (!node || typeof IntersectionObserver === "undefined") {
+      setIsInView(true);
+      return;
+    }
+    const observer = new IntersectionObserver(([entry]) => {
+      setIsInView(entry.isIntersecting);
+      if (!entry.isIntersecting) node.pause();
+    }, { rootMargin: "-80px" });
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
 
   // The learner can ask for less motion while the page is open.
   useEffect(() => {
@@ -36,7 +51,7 @@ export function HeroOverviewVideo() {
 
   useEffect(() => {
     const v = ref.current;
-    if (!v || !allowed) return;
+    if (!v || !allowed || !isInView) return;
     // Start after the page's own content: the poster is already on screen.
     const id = onRequest ? 0 : window.setTimeout(() => {
       Promise.resolve(v.play()).then(
@@ -50,7 +65,7 @@ export function HeroOverviewVideo() {
       window.clearTimeout(id);
       document.removeEventListener("visibilitychange", onHidden);
     };
-  }, [allowed, onRequest]);
+  }, [allowed, isInView, onRequest]);
 
   const toggle = () => {
     const v = ref.current;

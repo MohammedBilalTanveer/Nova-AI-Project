@@ -1,5 +1,5 @@
 /** On-screen layer for every walkable world: entry card, reticle, prompt, compass, pause menu, inspection panel, touch. */
-import { Accessibility, DoorOpen, Footprints, Gauge, Hand, Keyboard, Mouse, Pause, Play, RotateCcw, X } from "lucide-react";
+import { Accessibility, Check, DoorOpen, Footprints, Gauge, Hand, Keyboard, Mouse, Pause, Play, RotateCcw, X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { isTouchDevice, isTyping, lockControl, playerLive, QUALITY, touchInput, useExploration, type Quality } from "../../features/exploration/explorationStore";
 import { radToHeading, type WorldDef, type WorldInteractable } from "../../features/exploration/types";
@@ -236,7 +236,7 @@ export function ExplorationHUD({ def, interactables, inspect, objective, visited
                     i.onInteract();
                   }}
                 >
-                  {visited?.has(i.id) ? "✓ " : ""}
+                  {visited?.has(i.id) ? <Check size={12} aria-hidden className="mr-1 inline-block" /> : null}
                   {i.prompt}
                 </button>
               </li>

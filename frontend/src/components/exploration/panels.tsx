@@ -3,6 +3,7 @@ import { OrbitControls } from "@react-three/drei";
 import { Canvas } from "@react-three/fiber";
 import { MessageCircle } from "lucide-react";
 import type { ReactNode } from "react";
+import { tokens } from "../../tokens";
 import { useVoice } from "../../features/voice/voiceSession";
 import type { ExplorerMission } from "../../features/exploration/useExplorerMission";
 import { FactCards, SourcesPanel, VisitChecklist } from "../learning/LessonKit";
@@ -76,9 +77,9 @@ export function ArtefactViewer({ children, note, distance = 2.6 }: { children: R
     <figure className="overflow-hidden rounded-xl border border-white/10">
       <div className="h-52 bg-gradient-to-b from-ink-800 to-ink-950" role="img" aria-label={`Rotatable view. ${note}`}>
         <Canvas camera={{ position: [0, distance * 0.4, distance], fov: 38 }} dpr={[1, 1.5]}>
-          <hemisphereLight args={["#fff6e6", "#4a4038", 1.3]} />
+          <hemisphereLight args={[tokens.colors.artefactWarmLight, tokens.colors.artefactShadow, 1.3]} />
           <directionalLight position={[2, 3, 2]} intensity={2.4} />
-          <directionalLight position={[-3, 1, -2]} intensity={0.6} color="#bcd4ff" />
+          <directionalLight position={[-3, 1, -2]} intensity={0.6} color={tokens.colors.artefactCoolLight} />
           {children}
           <OrbitControls enablePan={false} minDistance={distance * 0.5} maxDistance={distance * 1.8} />
         </Canvas>

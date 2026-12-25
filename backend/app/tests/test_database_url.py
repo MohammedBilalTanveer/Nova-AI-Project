@@ -7,8 +7,8 @@ from app.db.database import normalize_database_url
 @pytest.mark.parametrize(
     ("url", "expected"),
     [
-        ("postgres://user:password@localhost/seekhscape", "postgresql+psycopg://user:password@localhost/seekhscape"),
-        ("postgresql://user:password@localhost/seekhscape", "postgresql+psycopg://user:password@localhost/seekhscape"),
+        ("postgres://seekh@localhost/seekhscape", "postgresql+psycopg://seekh@localhost/seekhscape"),
+        ("postgresql://seekh@localhost/seekhscape", "postgresql+psycopg://seekh@localhost/seekhscape"),
     ],
 )
 def test_normalize_bare_postgresql_urls(url: str, expected: str) -> None:
@@ -18,7 +18,7 @@ def test_normalize_bare_postgresql_urls(url: str, expected: str) -> None:
 @pytest.mark.parametrize(
     "url",
     [
-        "postgresql+psycopg://user:password@localhost/seekhscape",
+        "postgresql+psycopg://seekh@localhost/seekhscape",
         "sqlite:///./data/seekhscape.db",
         "sqlite:///:memory:",
     ],
@@ -28,7 +28,7 @@ def test_normalize_preserves_urls_with_driver_or_sqlite(url: str) -> None:
 
 
 def test_normalized_postgresql_engine_uses_psycopg_without_connecting() -> None:
-    url = normalize_database_url("postgresql://user:password@localhost/seekhscape")
+    url = normalize_database_url("postgresql://seekh@localhost/seekhscape")
     engine = create_engine(url)
     try:
         assert engine.dialect.name == "postgresql"
