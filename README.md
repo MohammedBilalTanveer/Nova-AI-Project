@@ -31,7 +31,9 @@ npm run dev
 
 Run the frontend checks with `npm run lint`, `npm run typecheck`, `npm run test`, and `npm run build` from `frontend/`. The Vite development server proxies `/api` to `http://localhost:8000` by default; run the API separately with `backend/.venv/Scripts/python.exe -m uvicorn app.main:app --app-dir backend --reload` from the repository root.
 
-## Docker Compose
+## Database and Render
+
+SQLite is the default database for local runs, tests, and Docker Compose. On Render, you can attach a Render PostgreSQL instance and set `DATABASE_URL` to its Internal Database URL. Tables are created automatically at startup.
 
 Run `docker compose config` to validate configuration, then `docker compose up --build` to start the stack. The site is served at <http://localhost:3000>; the API is proxied through Nginx. The API database is stored in the named `seekhscape_data` volume. See [deployment notes](docs/DEPLOYMENT.md).
 

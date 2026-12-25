@@ -17,6 +17,8 @@ services:
       # Enter the exact Vercel production origin during Blueprint creation.
       - key: CORS_ORIGINS
         sync: false
+      # SQLite is the default; tables are created automatically at startup.
+      # On Render, attach a Render PostgreSQL instance and set DATABASE_URL to its Internal Database URL.
       # Free services use ephemeral storage. A paid disk can mount at /app/data.
       - key: DATABASE_URL
         value: sqlite:////app/data/seekhscape.db
