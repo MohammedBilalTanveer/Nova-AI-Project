@@ -17,6 +17,16 @@ PATTERNS = {
     "database URL with password": r"postgres(?:ql)?(?:\+\w+)?://[^\s:/]+:[^\s@]{6,}@",
 }
 
+# Known fake values that are not secrets. Only these exact strings are ignored; any other match still fails.
+# "user:password@localhost": the example address in backend/app/tests/test_database_url.py, kept in Git history by commit 1786f5f.
+ALLOWED_PLACEHOLDERS = ("user:password@localhost",)
+
+
+def without_placeholders(text: str) -> str:
+    for placeholder in ALLOWED_PLACEHOLDERS:
+        text = text.replace(placeholder, "")
+    return text
+
 
 def git(*args: str) -> str:
     return subprocess.run(["git", *args], capture_output=True, check=True).stdout.decode("utf-8", "replace")
@@ -39,10 +49,10 @@ def main() -> int:
         if not p.is_file() or p.stat().st_size > 20_000_000:
             continue
         text = p.read_bytes().decode("latin-1")
-        found += [(name, f) for name, rx in PATTERNS.items() if re.search(rx, text)]
+        found += [(name, f) for name, rx in PATTERNS.items() if re.search(rx, without_placeholders(text))]
         found += [("a key from backend/.env", f) for k in keys if k[6:30] in text]
     history = git("log", "--all", "-p", "--no-color", "--text", "--", ".", ":!*.glb", ":!*.jpg", ":!*.webp", ":!*.bin", ":!*.hdr", ":!*.pdf", ":!*.mp4", ":!*.webm")
-    found += [(f"{name} in Git history", "-") for name, rx in PATTERNS.items() if re.search(rx, history)]
+    found += [(f"{name} in Git history", "-") for name, rx in PATTERNS.items() if re.search(rx, without_placeholders(history))]
     found += [("a key from backend/.env in Git history", "-") for k in keys if k[6:30] in history]
     for what, where in sorted(set(found)):
         print(f"FOUND {what}: {where}")
